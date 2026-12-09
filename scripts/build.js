@@ -83,6 +83,15 @@ function stripHtml(html) {
 const files = fs.readdirSync(ROOT).filter(f => f.toLowerCase().endsWith(".html"));
 console.log("Found source files:", files);
 
+if (files.length === 0) {
+  const manifestPath = path.join(CONTENTS, "manifest.json");
+  if (!fs.existsSync(manifestPath)) {
+    throw new Error(`No source HTML files or existing manifest found in ${ROOT}`);
+  }
+  console.warn("No source HTML files found; keeping the existing contents/manifest.json.");
+  process.exit(0);
+}
+
 const subjects = [];
 
 for (const file of files) {
