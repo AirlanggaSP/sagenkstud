@@ -88,9 +88,8 @@ app.get("/", (req, res) => {
           <div class="social-row">
             <span class="social-caption">Dibuat oleh Kreator · Terhubung di:</span>
             <nav aria-label="Sosial media kreator">
-              <a href="https://github.com" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">code</span>GitHub</a>
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>Instagram</a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">public</span>LinkedIn</a>
+              <a href="https://github.com/AirlanggaSP/" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">code</span>GitHub</a>
+              <a href="https://instagram.com/erlangg.sp/" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>Instagram</a>
             </nav>
           </div>
         </section>
