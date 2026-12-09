@@ -1,0 +1,14 @@
+{
+  "name": "belajar-platform",
+  "version": "1.0.0",
+  "description": "File-driven educational website (Miles style) — Node.js + Express",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
