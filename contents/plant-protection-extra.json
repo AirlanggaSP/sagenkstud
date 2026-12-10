@@ -1,0 +1,392 @@
+[
+ {
+  "chapterOrder": 0,
+  "question": "Pada suatu wilayah kering, pengamatan menunjukkan adanya kelompok telur belalang kembara di dalam tanah. Telur tersebut diketahui dapat mengalami diapause. Hujan mulai turun dan vegetasi muda mulai tumbuh, tetapi nimfa belum terlihat di permukaan.\n\nKeputusan pengamatan dan pengendalian yang paling rasional adalah …",
+  "label": "Soal 31 — Pilihan Ganda: Menentukan Jendela Pengendalian",
+  "type": "choice",
+  "options": [
+   "Menunggu sampai imago terbentuk karena fase tersebut paling mudah diamati.",
+   "Memusatkan pengamatan pada lokasi peneluran dan menyiapkan tindakan sebelum telur menetas.",
+   "Mengabaikan lokasi peneluran karena telur di dalam tanah tidak berkaitan dengan dinamika populasi berikutnya.",
+   "Mengalihkan seluruh pengendalian ke tanaman inang alternatif karena belalang bersifat monofag."
+  ],
+  "answer": 1,
+  "explanation": "Telur belalang kembara berada di dalam tanah dan dapat mengalami diapause. Karena stadia telur tersembunyi, pengamatan yang hanya mengandalkan nimfa atau imago akan melewatkan fase awal perkembangan populasi. Munculnya vegetasi setelah hujan menjadi petunjuk untuk meningkatkan kewaspadaan, tetapi bukan bukti bahwa semua telur langsung menetas. Pemantauan lokasi peneluran dan penentuan waktu penetasan lokal diperlukan agar tindakan dapat dilakukan sebelum nimfa berkembang dan imago menyebar.\n\nPilihan A terlambat karena menunggu imago berarti menunggu stadia yang memiliki kemampuan berpindah jauh. Pilihan C mengabaikan peran telur sebagai sumber populasi berikutnya. Pilihan D salah karena bahan belajar menggolongkan belalang kembara sebagai hama polifag."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Di petak padi pertama, petugas menemukan kelompok telur penggerek batang yang melekat pada daun. Di petak kedua, ditemukan wereng batang coklat yang telurnya diletakkan di dalam pelepah daun (leaf sheath). Jika sumber daya tenaga kerja untuk pemungutan manual terbatas, keputusan yang paling tepat adalah …",
+  "label": "Soal 32 — Pilihan Ganda: Kesesuaian Stadia dan Taktik",
+  "type": "choice",
+  "options": [
+   "Memprioritaskan kelompok telur penggerek batang karena terlihat dan dapat dipungut secara langsung.",
+   "Memprioritaskan telur wereng karena letaknya tersembunyi sehingga lebih mudah dijangkau.",
+   "Memungut kedua jenis telur dengan efisiensi yang sama karena lokasi telur tidak memengaruhi teknik.",
+   "Tidak melakukan pemungutan telur karena semua stadia telur hama padi berada di dalam tanah."
+  ],
+  "answer": 0,
+  "explanation": "Kelompok telur penggerek batang yang menempel pada daun relatif mudah ditemukan dan dipungut. Sebaliknya, telur wereng batang coklat berada di dalam pelepah daun sehingga lebih tersembunyi dan tidak cocok menjadi sasaran pemungutan manual dengan sumber daya terbatas. Pemilihan taktik harus mempertimbangkan lokasi stadia hama, bukan hanya keberadaan telur."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Sebuah kawasan kebun terdiri atas blok jambu, mangga, dan cabai yang berdekatan. Kerusakan buah meningkat menjelang pergantian musim. Petani selama ini hanya mengumpulkan buah busuk dari blok mangga, sementara perangkap dipasang hanya di satu sisi kawasan.\n\nSusun rancangan pengelolaan yang mempertimbangkan sifat polifag lalat buah, lokasi telur, lokasi pupa, dan pergerakan hama antarkomoditas. Jelaskan sekurang-kurangnya tiga tindakan dan alasan biologis setiap tindakan.",
+  "label": "Soal 33 — Analisis Kasus: Pengelolaan Lalat Buah Lintas Komoditas",
+  "type": "essay",
+  "explanation": "Rancangan yang baik harus mencakup seluruh kawasan dan beberapa tahap siklus hidup lalat buah:\n\n1. Perangkap feromon pada beberapa titik kawasan. Lalat buah bersifat polifag dan dapat berpindah antarkomoditas. Perangkap yang hanya dipasang di satu sisi berisiko tidak menggambarkan aktivitas di blok lain. Sebaran perangkap perlu mewakili blok jambu, mangga, dan cabai serta area perbatasannya. Hasil tangkapan digunakan sebagai indikator aktivitas imago, bukan satu-satunya ukuran kerusakan. 2. Sanitasi buah terserang pada seluruh komoditas. Telur diletakkan di dalam buah dan larva berkembang di sana. Karena itu, buah terserang atau jatuh perlu dikumpulkan dan ditangani agar tidak menjadi sumber perkembangan generasi berikutnya. Sanitasi hanya di blok mangga tidak memadai jika jambu atau komoditas lain tetap menjadi inang. 3. Pengelolaan tanah setelah panen atau setelah buah terserang dibersihkan. Pupa berada di dalam tanah. Pengelolaan tanah yang sesuai dapat mengurangi peluang pupa bertahan, tetapi penerapannya perlu diselaraskan dengan sistem budidaya dan kondisi tanah. 4. Koordinasi waktu antarpetani dan antarblok. Pengendalian parsial pada satu komoditas dapat diikuti perpindahan lalat ke inang di blok lain. Tindakan perlu disinkronkan agar sumber inang dan tempat berkembang tidak terus tersedia.\n\nJawaban memperoleh nilai tinggi bila menjelaskan bahwa perangkap menargetkan imago, sanitasi memutus stadia telur/larva di buah, dan pengelolaan tanah menargetkan pupa."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Pada lahan kering yang akan ditanami kembali, petani menemukan larva uret (Lepidiota stigma) di dalam tanah. Riwayat lahan menunjukkan bahwa kerusakan tanaman tidak selalu tampak pada awal musim, sedangkan siklus hidup uret dapat berlangsung sekitar satu tahun.\n\nJelaskan mengapa inspeksi tanaman di atas permukaan tanah saja berisiko terlambat mendeteksi masalah. Rancang pendekatan pengamatan dan pengelolaan yang sesuai dengan informasi siklus hidup tersebut. Sebutkan informasi tambahan yang harus dikumpulkan sebelum menetapkan jadwal tindakan.",
+  "label": "Soal 34 — Analisis Kasus: Uret pada Lahan Kering",
+  "type": "essay",
+  "explanation": "Inspeksi tajuk saja berisiko terlambat karena larva uret hidup di dalam tanah dan dapat merusak bagian tanaman yang tidak langsung terlihat dari atas permukaan. Siklus hidup sekitar satu tahun juga berarti keberadaan populasi dapat berhubungan dengan kondisi musim atau penanaman sebelumnya; pengamatan singkat pada satu waktu tidak cukup menggambarkan seluruh siklus.\n\nPendekatan yang dapat dilakukan adalah:\n\nmelakukan pengambilan contoh tanah pada beberapa titik yang mewakili petak untuk memeriksa keberadaan larva;\n\nmencatat jumlah dan stadia larva, lokasi temuan, kondisi kelembapan/lahan, serta pola kerusakan tanaman;\n\nmengulang pengamatan pada waktu yang ditetapkan agar perubahan populasi dapat dibaca;\n\nmemeriksa riwayat tanaman dan pola lahan kering, serta menjaga atau memanfaatkan musuh alami yang relevan;\n\nmenghubungkan hasil pengamatan tanah dengan keputusan budidaya dan pengendalian, bukan hanya gejala tajuk.\n\nSebelum menetapkan jadwal tindakan, perlu diketahui waktu kemunculan stadia larva pada lokasi tersebut, kepadatan dan distribusi larva, riwayat serangan, tanaman yang akan ditanam, serta keberadaan musuh alami. Bahan belajar menyebut siklus sekitar satu tahun, tetapi tidak memberikan kalender fenologi lokal yang dapat langsung dipakai untuk semua wilayah."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Pada suatu hamparan padi, aplikasi insektisida dilakukan secara rutin sejak awal musim. Setelah beberapa kali aplikasi, populasi wereng batang coklat justru meningkat. Petani kemudian berencana menaikkan frekuensi penyemprotan.\n\nAnalisis kemungkinan mekanisme yang menyebabkan peningkatan populasi tersebut. Setelah itu, ajukan strategi korektif yang menggabungkan pengelolaan pola tanam, monitoring, dan konservasi musuh alami.",
+  "label": "Soal 35 — Analisis Sebab-Akibat: Resurgence Wereng",
+  "type": "essay",
+  "explanation": "Peningkatan populasi setelah penyemprotan dapat mengindikasikan resurgence. Salah satu mekanisme utamanya ialah insektisida tidak hanya mengenai wereng, tetapi juga membunuh predator dan parasitoid yang sebelumnya menekan populasi wereng. Ketika tekanan musuh alami berkurang, wereng yang tersisa dapat berkembang tanpa pengendalian biologis yang memadai. Bahan belajar juga menjelaskan bahwa beberapa pestisida dapat memengaruhi proses biologis yang berkaitan dengan reproduksi wereng.\n\nMenaikkan frekuensi penyemprotan tanpa diagnosis berisiko memperkuat masalah. Strategi korektif yang lebih tepat meliputi:\n\n1. menghentikan aplikasi kalender dan melakukan penghitungan populasi secara berkala; 2. mencatat stadia wereng, tingkat kerusakan, dan keberadaan predator/parasitoid; 3. menghubungkan keputusan intervensi dengan ambang ekonomi; 4. mengurangi pola tanam padi terus-menerus melalui sinkronisasi tanam atau jeda/rotasi yang sesuai; 5. mengonservasi musuh alami dan menghindari aplikasi yang tidak diperlukan; 6. bila ambang mengharuskan tindakan kimia, memilih produk yang tepat dan menerapkan strategi anti-resistensi.\n\nKunci analisisnya adalah memahami bahwa lonjakan populasi tidak otomatis berarti dosis kurang tinggi; perubahan keseimbangan hama–musuh alami setelah penyemprotan perlu diperiksa."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Dua lokasi mengalami masalah berbeda. Lokasi P memiliki telur penggerek batang padi dalam kelompok pada daun, sedangkan lokasi Q memiliki telur belalang kembara yang tertanam di tanah dan mengalami diapause.\n\nBandingkan kedua situasi tersebut dari segi kemudahan deteksi, waktu kritis intervensi, dan teknik pengendalian yang paling logis. Mengapa satu protokol pengamatan yang sama tidak cukup untuk kedua lokasi?\n\nBab 2. Diagnosis, Surveillance, dan Monitoring",
+  "label": "Soal 36 — Perbandingan Strategis: Penggerek Batang dan Belalang Kembara",
+  "type": "essay",
+  "explanation": "Lokasi telur: penggerek batang padi meletakkan telur berkelompok pada daun, sedangkan telur belalang kembara berada di dalam tanah.\n\nKemudahan deteksi: kelompok telur penggerek relatif terlihat saat inspeksi tanaman; telur belalang lebih sulit ditemukan karena tersembunyi di tanah.\n\nJendela penting: penggerek batang perlu dipantau ketika kelompok telur ditemukan dan sebelum larva masuk ke jaringan tanaman. Pada belalang kembara, pemantauan diarahkan ke lokasi peneluran dan periode sebelum penetasan/kemunculan nimfa.\n\nTaktik yang logis: pemungutan kelompok telur penggerek batang secara manual dapat dipertimbangkan, disertai monitoring dan taktik lain sesuai kondisi. Pada belalang, pemantauan lokasi peneluran dan waktu penetasan menjadi penting agar tindakan dapat disiapkan sebelum populasi berkembang.\n\nProtokol yang sama tidak cukup karena unit pengamatan dan akses terhadap stadia rentan berbeda. Penggerek batang dapat dicari melalui inspeksi daun, sedangkan belalang memerlukan perhatian pada lokasi peneluran di tanah dan kondisi lingkungan yang memicu perkembangan setelah diapause.\n\nBab 2. Diagnosis, Surveillance, dan Monitoring"
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Berdasarkan ciri visual dan informasi bioekologi pada Bab 1:\n\n1. Identifikasi organisme yang paling mungkin ditunjukkan oleh gambar. 2. Klasifikasikan cara makannya dan kisaran inangnya. 3. Jelaskan mengapa pemantauan tidak cukup dilakukan hanya pada blok pepaya. 4. Sebutkan dua jenis informasi lapangan yang perlu dicatat agar surveilans dapat membantu menentukan sebaran serangan.",
+  "label": "Soal 67 — Identifikasi Visual: Koloni Kutu Putih pada Pepaya",
+  "type": "essay",
+  "explanation": "1. Organisme yang paling mungkin adalah kutu putih pepaya (Paracoccus marginatus). Bahan belajar memberi keterangan bahwa koloni hama ini dapat ditemukan pada bagian tanaman pepaya seperti yang terlihat pada gambar. 2. Kutu putih pepaya termasuk hama penghisap dan bersifat polifag, dengan inang yang dicantumkan pada bahan belajar antara lain pepaya, jambu, dan tomat. 3. Kutu putih pepaya tidak terbatas pada satu komoditas. Jika pemantauan hanya dilakukan pada blok pepaya, keberadaan populasi pada tanaman inang lain dapat terlewat dan menjadi sumber keberlanjutan atau perpindahan serangan. 4. Informasi lapangan yang dapat dicatat meliputi (a) lokasi dan jenis tanaman inang yang ditemukan terserang, serta (b) tingkat/kelimpahan koloni pada bagian tanaman dan waktu pengamatan. Pencatatan kondisi lingkungan dan keberadaan musuh alami juga dapat membantu interpretasi dinamika populasinya.\n\nInti penalaran: identifikasi organisme harus dihubungkan dengan sifat polifag dan statusnya sebagai hama eksotik yang dibahas dalam bahan belajar. Karena kisaran inangnya luas, pemantauan perlu mempertimbangkan skala lintas tanaman dan lokasi.",
+  "image": "/assets/plant-protection-extra/question-67.png",
+  "imageAlt": "Koloni putih pada bagian buah dan tangkai pepaya."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Sebuah lahan akan ditanami tanaman perkebunan setelah periode bera. Ketika tanah digali, ditemukan organisme seperti pada gambar.\n\n1. Identifikasi kelompok hama dan stadia yang tampak. 2. Jelaskan mengapa inspeksi daun dan perangkap serangga terbang saja tidak memadai untuk mendeteksi risiko hama ini. 3. Rancang pengambilan contoh tanah sederhana yang dapat membandingkan tingkat keberadaan larva antarbagian petak. Sebutkan variabel yang perlu dicatat. 4. Hubungkan temuan tersebut dengan informasi siklus hidup uret dalam bahan belajar.",
+  "label": "Soal 68 — Identifikasi Visual: Larva Uret di Dalam Tanah",
+  "type": "essay",
+  "explanation": "1. Gambar menunjukkan larva uret (grub), yaitu stadia larva hama kumbang yang pada bahan belajar dicontohkan dengan Lepidiota stigma. 2. Larva berada di dalam tanah sehingga pengamatan tajuk tidak langsung menunjukkan keberadaannya. Perangkap serangga terbang juga tidak secara langsung mengukur jumlah larva yang sedang berada di zona perakaran/tanah. 3. Pengambilan contoh dapat dilakukan dengan menetapkan beberapa titik yang mewakili bagian petak (misalnya bagian dekat tepi, tengah, dan area dengan riwayat tanaman merana), kemudian mengambil contoh tanah pada setiap titik dan menghitung larva yang ditemukan. Agar data dapat dibandingkan, ukuran contoh dan prosedur pengambilan perlu dibuat konsisten. Catat lokasi titik, jumlah larva, stadia/ukuran relatif, tanggal, kondisi tanah, tanaman yang sedang atau pernah ditanam, serta gejala pada tanaman di sekitar titik. 4. Bahan belajar menyatakan siklus hidup uret dapat berlangsung sekitar satu tahun. Karena itu, hasil pengamatan pada satu waktu sebaiknya dibaca bersama riwayat lahan dan pengamatan berulang; ketiadaan gejala tajuk pada awal musim tidak membuktikan bahwa larva tidak ada.\n\nInti penalaran: monitoring perlu disesuaikan dengan relung stadia hama. Untuk larva yang hidup di tanah, pengamatan tanah lebih relevan daripada hanya mengamati daun.",
+  "image": "/assets/plant-protection-extra/question-68.png",
+  "imageAlt": "Larva uret berwarna putih berbentuk melengkung di dalam tanah."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Gunakan gambar dan informasi bioekologi belalang kembara untuk menjawab pertanyaan berikut:\n\n1. Identifikasi spesies yang dibahas dalam bahan belajar dan klasifikasikan tipe kerusakan makanannya. 2. Jelaskan hubungan antara diapause telur di dalam tanah, musim kering panjang, dan kemunculan kelompok nimfa setelah kondisi lingkungan berubah. 3. Pada fase mana surveilans sebaiknya diarahkan sebelum populasi dapat menyebar luas? Berikan alasan biologis. 4. Mengapa pengamatan yang hanya dilakukan pada tanaman yang sudah mengalami kerusakan berat merupakan strategi yang terlambat?",
+  "label": "Soal 69 — Identifikasi Visual: Belalang Kembara yang Makan Berkelompok",
+  "type": "essay",
+  "explanation": "1. Spesies yang dibahas adalah belalang kembara (Locusta migratoria). Bahan belajar mengelompokkannya sebagai hama pemakan/pemotong jaringan daun. 2. Telur belalang kembara berada di dalam tanah dan dapat mengalami diapause. Fase ini memungkinkan telur bertahan selama kondisi tidak menguntungkan, termasuk periode kering. Ketika kondisi lingkungan berubah dan vegetasi muda kembali tersedia, penetasan dapat diikuti kemunculan nimfa dalam jumlah besar. 3. Surveilans sebaiknya diarahkan pada lokasi peneluran dan keberadaan telur di dalam tanah sebelum penetasan. Langkah ini lebih dini daripada menunggu imago yang telah mampu bergerak/menyebar jauh. 4. Kerusakan berat pada tanaman menunjukkan bahwa aktivitas makan sudah berlangsung. Jika pengamatan baru dimulai pada tahap tersebut, peluang untuk mengintervensi populasi sebelum nimfa berkembang dan menyebar menjadi lebih kecil.\n\nInti penalaran: lokasi dan stadia telur, diapause, serta kemampuan penyebaran perlu dibaca sebagai satu rangkaian bioekologi.",
+  "image": "/assets/plant-protection-extra/question-69.png",
+  "imageAlt": "Sekelompok belalang sedang memakan daun tanaman."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Perhatikan diagram siklus hidup tersebut.\n\n1. Tuliskan urutan stadia yang ditunjukkan, dimulai dari telur. 2. Tentukan stadia yang paling logis menjadi sasaran pemungutan manual dan jelaskan alasannya berdasarkan lokasi stadia. 3. Jelaskan mengapa pengendalian yang baru dilakukan setelah larva berada di dalam batang cenderung lebih sulit diarahkan secara langsung. 4. Usulkan satu prosedur monitoring yang dapat mendeteksi keberadaan kelompok telur sebelum larva masuk ke jaringan tanaman.",
+  "label": "Soal 70 — Interpretasi Visual: Siklus Hidup Penggerek Batang Padi Kuning",
+  "type": "essay",
+  "explanation": "1. Urutan stadia yang ditunjukkan adalah telur berkelompok → larva → pupa → imago. Imago kemudian menghasilkan kelompok telur dan siklus berulang. 2. Stadia telur menjadi sasaran paling logis untuk pemungutan manual karena kelompok telur menempel pada daun dan relatif terlihat ketika inspeksi dilakukan. Tindakan harus dilakukan sebelum telur menetas. 3. Setelah menetas, larva masuk/menggerek jaringan batang. Posisi larva di dalam jaringan tanaman membuatnya lebih terlindung dan lebih sulit dijangkau secara langsung dibandingkan kelompok telur yang berada di permukaan daun. 4. Monitoring dapat dilakukan melalui inspeksi rutin daun untuk menemukan kelompok telur, dengan pencatatan lokasi petak, jumlah kelompok telur, dan waktu pengamatan. Titik pengamatan perlu mewakili kondisi petak dan diulang agar perubahan dapat dinilai.\n\nInti penalaran: pemahaman siklus hidup membantu menentukan jendela pengendalian sebelum hama memasuki bagian tanaman yang lebih sulit dijangkau.",
+  "image": "/assets/plant-protection-extra/question-70.png",
+  "imageAlt": "Diagram siklus hidup penggerek batang padi kuning yang menunjukkan kelompok telur, larva, pupa, dan imago."
+ },
+ {
+  "chapterOrder": 0,
+  "question": "Berdasarkan gambar dan materi tentang Bactrocera sp.:\n\n1. Identifikasi kelompok hama yang tampak. 2. Jelaskan lokasi peletakan telur dan lokasi perkembangan pupa. 3. Susun strategi pengelolaan yang menargetkan sekurang-kurangnya dua stadia berbeda dalam siklus hidupnya. 4. Jelaskan mengapa pemasangan perangkap untuk menangkap imago saja tidak cukup sebagai satu-satunya tindakan pengelolaan.",
+  "label": "Soal 71 — Identifikasi Visual: Lalat Buah pada Komoditas",
+  "type": "essay",
+  "explanation": "1. Gambar menunjukkan lalat buah dewasa dari kelompok Bactrocera sp. 2. Menurut bahan belajar, telur diletakkan di dalam buah, sedangkan pupa berkembang di dalam tanah. 3. Strategi pengelolaan dapat menggabungkan: (a) perangkap feromon untuk memantau/menangkap imago; (b) sanitasi dengan mengumpulkan dan menangani buah terserang agar telur dan larva di dalam buah tidak melanjutkan perkembangan; serta (c) pengelolaan tanah yang sesuai setelah buah terserang dibersihkan untuk menargetkan stadia pupa. 4. Perangkap imago hanya menargetkan sebagian siklus hidup. Telur dan larva yang berada di dalam buah serta pupa di dalam tanah tidak otomatis teratasi hanya dengan menangkap lalat dewasa. Selain itu, sifat polifag memungkinkan lalat berpindah di antara komoditas yang berdekatan.\n\nInti penalaran: pengelolaan perlu menargetkan lokasi stadia yang berbeda, sekaligus memperhitungkan tanaman inang alternatif dalam lanskap kebun.",
+  "image": "/assets/plant-protection-extra/question-71.png",
+  "imageAlt": "Lalat buah dewasa berada pada permukaan buah."
+ },
+ {
+  "chapterOrder": 1,
+  "question": "Pemetaan UAV dengan sensor NIR dan model klasifikasi menunjukkan beberapa pohon jeruk sebagai kandidat terinfeksi Huanglongbing (HLB). Gejala visual belum konsisten dan hasil pemetaan hanya menunjukkan lokasi yang perlu diperiksa lebih lanjut.\n\nLangkah lanjutan yang paling tepat adalah …",
+  "label": "Soal 37 — Pilihan Ganda: Alur Konfirmasi Diagnosis",
+  "type": "choice",
+  "options": [
+   "Menetapkan seluruh pohon yang terpetakan sebagai positif HLB tanpa pemeriksaan tambahan.",
+   "Menggunakan peta untuk menentukan titik inspeksi, mengambil sampel jaringan, lalu melakukan konfirmasi diagnostik yang sesuai.",
+   "Mengganti pemeriksaan lapangan dengan pemasangan pitfall trap di bawah setiap pohon.",
+   "Menganggap hasil NIR sebagai bukti langsung keberadaan DNA patogen."
+  ],
+  "answer": 1,
+  "explanation": "Sensor NIR dan model klasifikasi membantu menyaring lokasi yang patut diperiksa. Peta tersebut tidak otomatis membuktikan keberadaan patogen karena perubahan reflektansi dapat dipengaruhi faktor lain. Langkah yang benar adalah menggunakan peta untuk menentukan lokasi inspeksi, mengambil sampel jaringan yang representatif, lalu mengonfirmasi dugaan dengan metode diagnostik yang sesuai, misalnya pemeriksaan laboratorium atau PCR berdasarkan kebutuhan."
+ },
+ {
+  "chapterOrder": 1,
+  "question": "Tim monitoring ingin mengestimasi keberadaan kumbang tanah dan semut yang aktif bergerak di permukaan tanah. Perangkap yang paling sesuai dengan sasaran pengamatan tersebut adalah …",
+  "label": "Soal 38 — Pilihan Ganda: Memilih Perangkap Berdasarkan Relung Aktivitas",
+  "type": "choice",
+  "options": [
+   "Spore trap.",
+   "Malaise trap.",
+   "Pitfall trap.",
+   "Feromone trap."
+  ],
+  "answer": 2,
+  "explanation": "Pitfall trap merupakan perangkap lubang di permukaan tanah untuk serangga yang aktif bergerak di permukaan, seperti kumbang tanah dan semut. Spore trap digunakan untuk menangkap spora di udara, Malaise trap untuk serangga terbang, sedangkan feromone trap menggunakan senyawa penarik yang spesifik."
+ },
+ {
+  "chapterOrder": 1,
+  "question": "Pada satu petak sayuran, sebagian tanaman menunjukkan daun menguning dan layu. Pada beberapa batang yang dipotong, terlihat cairan berlendir keluar dari jaringan. Pada petak lain, gejala menguning tampak serupa, tetapi tidak ditemukan cairan, miselium, atau struktur penyebab lain.\n\nBuat alur diagnosis untuk membedakan kemungkinan gangguan pada kedua petak. Pisahkan bukti berupa respons tanaman dan bukti berupa keberadaan penyebab. Jelaskan kapan pemeriksaan mikroskopis, ELISA, atau PCR layak dipertimbangkan.",
+  "label": "Soal 39 — Analisis Kasus: Diagnosis Gangguan Tanaman",
+  "type": "essay",
+  "explanation": "Pada kedua petak, daun menguning dan layu merupakan symptom, yaitu respons tanaman terhadap gangguan. Cairan berlendir yang keluar dari jaringan merupakan sign karena menunjukkan bukti fisik yang berkaitan dengan penyebab gangguan, dalam bahan belajar dicontohkan sebagai ooze bakteri.\n\nAlur diagnosis yang dapat diterapkan:\n\n1. Pemetaan gejala. Catat distribusi tanaman layu/menguning, bagian tanaman yang terdampak, umur tanaman, dan perkembangan gejala dari waktu ke waktu. 2. Pencarian tanda. Periksa jaringan batang, daun, akar, atau bagian lain untuk mencari ooze, miselium, frass, exuvia, atau tanda lain yang relevan. 3. Pemeriksaan awal. Gunakan pengamatan manual dan mikroskopis untuk menilai struktur yang ditemukan serta mempersempit kemungkinan penyebab. 4. Pemeriksaan lanjutan. ELISA dapat dipertimbangkan untuk mendeteksi protein spesifik patogen melalui reaksi antibodi-antigen, terutama pada kegiatan skrining. PCR dapat digunakan saat diperlukan deteksi DNA target dalam jumlah sangat sedikit atau konfirmasi yang lebih spesifik. 5. Perbandingan antarpetak. Petak tanpa tanda penyebab tidak otomatis bebas patogen, tetapi perlu diperiksa kemungkinan gangguan abiotik atau penyebab lain. Kesimpulan tidak boleh hanya berdasar gejala menguning yang tidak spesifik.\n\nPemeriksaan molekuler tidak perlu dilakukan secara otomatis untuk semua contoh. Pemilihannya mengikuti tujuan pemeriksaan, ketersediaan fasilitas, dan hasil pemeriksaan awal."
+ },
+ {
+  "chapterOrder": 1,
+  "question": "Citra Sentinel-2 digunakan untuk memetakan dugaan sebaran hawar daun bakteri (bacterial leaf blight/BLB) pada sawah. Beberapa indeks vegetasi dan indeks terkait air menghasilkan pola spasial yang tidak sepenuhnya sama.\n\nRancang prosedur validasi lapangan agar peta tersebut dapat digunakan secara bertanggung jawab. Dalam jawaban, bahas pemilihan titik sampel, pencatatan gejala, konfirmasi penyebab, dan alasan mengapa indeks citra tidak boleh langsung dianggap sebagai diagnosis definitif.",
+  "label": "Soal 40 — Analisis Metode: Validasi Peta Sentinel-2",
+  "type": "essay",
+  "explanation": "Validasi peta perlu dilakukan melalui ground truth yang dirancang agar mewakili variasi kondisi dalam citra.\n\n1. Pilih titik sampel secara representatif. Ambil titik dari area dengan indeks tinggi, sedang, dan rendah, serta area pembanding yang tampak sehat. Catat koordinat dan kondisi petak. 2. Lakukan inspeksi tanaman. Pada setiap titik, catat keberadaan dan pola gejala BLB, tingkat kerusakan, stadia tanaman, serta kemungkinan penyebab lain yang menimbulkan respons spektral serupa. 3. Ambil sampel untuk konfirmasi. Sampel dari tanaman bergejala dan pembanding dapat diperiksa dengan metode diagnosis yang sesuai. Metode laboratorium dipilih menurut kebutuhan identifikasi dan ketersediaan fasilitas. 4. Bandingkan hasil lapangan dengan indeks citra. Evaluasi apakah area yang ditandai indeks tinggi benar-benar berkaitan dengan kejadian BLB. Periksa pula kasus negatif palsu, yaitu titik yang bergejala tetapi tidak ditandai citra. 5. Perbarui interpretasi peta. Hasil validasi digunakan untuk membatasi klaim, memperbaiki interpretasi spasial, dan menentukan lokasi inspeksi tambahan.\n\nIndeks citra menggambarkan karakter reflektansi atau kondisi vegetasi, bukan identitas penyebab secara langsung. Karena itu, peta Sentinel-2 merupakan alat pemantauan skala luas yang perlu divalidasi, bukan pengganti diagnosis lapangan dan laboratorium."
+ },
+ {
+  "chapterOrder": 1,
+  "question": "Hasil tangkapan perangkap serangga pada satu petak selama empat minggu berturut-turut adalah sebagai berikut:\n\nMinggu 1: 8 tangkapan.\n\nMinggu 2: 13 tangkapan.\n\nMinggu 3: 25 tangkapan.\n\nMinggu 4: 27 tangkapan.\n\nInterpretasikan tren tersebut. Apakah data ini sudah cukup untuk menyimpulkan bahwa tindakan pengendalian kimia harus dilakukan? Jelaskan data tambahan yang diperlukan dan bagaimana hasil monitoring seharusnya memengaruhi keputusan.",
+  "label": "Soal 41 — Interpretasi Data: Tren Monitoring",
+  "type": "essay",
+  "explanation": "Tangkapan meningkat dari 8 menjadi 13, kemudian 25 dan 27. Pola ini menunjukkan kenaikan tajam sampai minggu ketiga dan kenaikan yang lebih kecil pada minggu keempat. Dengan demikian, populasi atau aktivitas serangga yang terwakili perangkap sedang meningkat, tetapi laju kenaikannya tampak melambat pada pengamatan terakhir.\n\nData tersebut belum cukup untuk menyimpulkan bahwa tindakan kimia harus dilakukan. Jumlah tangkapan perangkap bukan secara otomatis sama dengan kepadatan hama pada tanaman atau tingkat kerusakan. Keputusan memerlukan:\n\nidentifikasi spesies yang tertangkap;\n\nhubungan tangkapan dengan populasi pada tanaman dan tingkat kerusakan;\n\nambang tindakan/ambang ekonomi yang relevan untuk komoditas dan hama tersebut;\n\nstadia tanaman dan stadia hama;\n\nkeberadaan musuh alami serta kondisi lingkungan;\n\nkonsistensi metode, posisi, dan lama pemasangan perangkap.\n\nMonitoring perlu dilanjutkan untuk melihat tren. Jika data lapangan menunjukkan ambang telah tercapai, barulah opsi pengendalian dipilih menurut prinsip IPM. Bila belum, petani dapat mempertahankan pencegahan dan meningkatkan frekuensi pengamatan."
+ },
+ {
+  "chapterOrder": 1,
+  "question": "Sebuah tim ingin menjalankan dua kegiatan: (1) memantau perubahan populasi serangga kecil terbang di dalam satu greenhouse dari minggu ke minggu; dan (2) melakukan survei keanekaragaman serangga terbang pada beberapa habitat di sekitar kebun.\n\nPilih jenis perangkap yang sesuai untuk masing-masing kegiatan dari daftar perangkap dalam bahan belajar. Jelaskan perbedaan tujuan, cara membaca hasil, dan keterbatasan interpretasi dari kedua kegiatan tersebut.\n\nBab 3. Pengendalian Hama Terpadu (IPM/PHT)",
+  "label": "Soal 42 — Perancangan Monitoring: Perangkap dan Tujuan Survei",
+  "type": "essay",
+  "explanation": "1. Greenhouse: sticky trap. Papan lengket sesuai untuk menangkap dan memantau serangga kecil yang terbang, misalnya thrips atau lalat putih. Perangkap dipasang konsisten pada lokasi dan ketinggian yang ditetapkan, kemudian jumlah dan jenis tangkapan dicatat secara berkala. Karena tujuannya monitoring temporal, posisi dan prosedur perlu dijaga agar hasil antarminggu dapat dibandingkan. 2. Survei keanekaragaman lintas habitat: Malaise trap. Perangkap tenda ini sesuai untuk menangkap berbagai serangga terbang pada kegiatan survei. Hasilnya digunakan untuk mencatat komposisi atau keanekaragaman yang terwakili oleh metode dan lokasi pemasangan.\n\nKeduanya tidak boleh ditafsirkan sebagai ukuran populasi absolut tanpa mempertimbangkan efisiensi tangkap, kondisi cuaca, durasi, posisi, dan perilaku serangga. Sticky trap pada satu greenhouse terutama berguna untuk melihat perubahan tangkapan dengan prosedur tetap; Malaise trap lebih sesuai untuk survei komunitas serangga terbang pada beberapa habitat.\n\nBab 3. Pengendalian Hama Terpadu (IPM/PHT)"
+ },
+ {
+  "chapterOrder": 1,
+  "question": "Pada gambar terlihat struktur putih menyerupai benang pada jaringan tanaman.\n\n1. Apakah struktur tersebut termasuk symptom atau sign? Jelaskan dasar klasifikasinya. 2. Berikan contoh satu symptom yang mungkin muncul pada tanaman yang mengalami gangguan, lalu bedakan dengan struktur pada gambar. 3. Rancang urutan pemeriksaan lanjutan yang dapat digunakan untuk mendukung diagnosis, mulai dari pengamatan manual hingga teknik laboratorium. 4. Mengapa gambar tersebut belum cukup untuk menetapkan identitas spesies patogen secara definitif?\n\nBAGIAN B — KUNCI JAWABAN DAN PEMBAHASAN\n\nBab 1. Hama Utama Tanaman Penting",
+  "label": "Soal 72 — Diagnosis Visual: Miselium pada Jaringan Tanaman",
+  "type": "essay",
+  "explanation": "1. Struktur putih menyerupai benang pada gambar merupakan sign, karena menunjukkan struktur fisik patogen (miselium) pada jaringan tanaman, bukan respons tanaman terhadap gangguan. 2. Contoh symptom adalah daun menguning, layu, atau muncul bercak. Gejala tersebut merupakan respons tanaman dan dapat disebabkan oleh berbagai gangguan. Miselium pada gambar merupakan bukti fisik keberadaan penyebab. 3. Urutan pemeriksaan dapat dimulai dengan mengamati gejala dan lokasi jaringan yang menunjukkan struktur tersebut, mendokumentasikan pola sebaran pada tanaman, kemudian melakukan pemeriksaan mikroskopis. Bila diperlukan konfirmasi laboratorium, ELISA dapat dipilih untuk mendeteksi protein spesifik patogen dengan antibodi, sedangkan PCR dapat digunakan untuk mengamplifikasi dan mendeteksi fragmen DNA target. Pemilihan uji harus menyesuaikan dugaan penyebab dan fasilitas yang tersedia. 4. Struktur miselium yang terlihat mendukung dugaan adanya patogen, tetapi penampakan visual saja belum tentu membedakan spesies atau kelompok patogen secara pasti. Identifikasi lebih lanjut memerlukan pemeriksaan morfologi/mikroskopis atau metode diagnostik spesifik.\n\nInti penalaran: gambar dapat membantu mengenali sign, tetapi diagnosis definitif perlu menggabungkan pola symptom, bukti sign, dan pemeriksaan konfirmasi yang sesuai.\n\n1. Soal disusun dengan mengembangkan konsep, mekanisme, contoh, dan tabel pada enam bab yang tersedia dalam PDF. Chapter 9 tidak dibahas karena memang tidak termasuk dalam berkas bahan belajar. 2. Angka pada soal perhitungan No. 65 adalah angka hipotetis yang diberikan khusus untuk latihan. Angka tersebut tidak dimaksudkan sebagai rekomendasi dosis pestisida lapangan. 3. Pada soal analisis, kunci jawaban menyajikan unsur jawaban inti. Jawaban mahasiswa dapat menggunakan susunan berbeda selama didukung alasan biologis, ekologis, dan prinsip pengendalian yang tepat. 4. Untuk penerapan lapangan, keputusan penggunaan pestisida, agen hayati, perangkap, atau teknik budidaya harus disesuaikan dengan komoditas, OPT yang teridentifikasi, kondisi setempat, serta ketentuan resmi yang berlaku.",
+  "image": "/assets/plant-protection-extra/question-72.png",
+  "imageAlt": "Struktur putih menyerupai benang pada jaringan tanaman."
+ },
+ {
+  "chapterOrder": 2,
+  "question": "Monitoring pada suatu petak menunjukkan populasi hama masih di bawah Economic Threshold (ET). Predator alami juga ditemukan dalam jumlah cukup, dan tanaman belum menunjukkan kerusakan yang mengancam hasil.\n\nKeputusan yang paling konsisten dengan prinsip IPM adalah …",
+  "label": "Soal 43 — Pilihan Ganda: Keputusan di Bawah Ambang",
+  "type": "choice",
+  "options": [
+   "Melakukan penyemprotan menyeluruh agar populasi hama menjadi nol.",
+   "Menghentikan semua pengamatan karena predator sudah ditemukan.",
+   "Mempertahankan tindakan pencegahan, melanjutkan monitoring, dan menghindari intervensi kimia yang belum diperlukan.",
+   "Mengganti seluruh tanaman karena keberadaan hama selalu menandakan kegagalan budidaya."
+  ],
+  "answer": 2,
+  "explanation": "Ketika populasi berada di bawah ET dan musuh alami masih bekerja, IPM tidak mengharuskan pemusnahan seluruh hama. Tindakan pencegahan dan monitoring tetap dijalankan, sementara intervensi yang berisiko tinggi—terutama pestisida—ditunda sampai data menunjukkan kebutuhan. Menghentikan pengamatan juga tidak tepat karena populasi dapat berubah."
+ },
+ {
+  "chapterOrder": 2,
+  "question": "Dalam suatu program IPM, petani telah menentukan tindakan berdasarkan monitoring dan ambang tindakan. Setelah pengendalian dilaksanakan, tidak ada penghitungan ulang populasi maupun pencatatan perubahan kerusakan.\n\nBagian kerangka IPM yang paling jelas belum dijalankan adalah …",
+  "label": "Soal 44 — Pilihan Ganda: Evaluasi Keberhasilan Pengendalian",
+  "type": "choice",
+  "options": [
+   "Checking of success.",
+   "Pest identification.",
+   "Prevention.",
+   "Available technique."
+  ],
+  "answer": 0,
+  "explanation": "Checking of success merupakan pemeriksaan keberhasilan setelah tindakan dilaksanakan. Tanpa penghitungan ulang atau pencatatan perubahan populasi/kerusakan, pengelola tidak dapat menilai apakah tindakan efektif, perlu disesuaikan, atau justru menimbulkan dampak yang tidak diinginkan."
+ },
+ {
+  "chapterOrder": 2,
+  "question": "Sebuah kebun sayuran menghadapi tiga kondisi: populasi hama utama masih berada di bawah ET, kelembapan tajuk meningkat, dan beberapa petak menunjukkan kenaikan populasi hama dari minggu ke minggu. Petani memiliki akses ke sanitasi tanaman, perangkap, agen hayati, dan pestisida terdaftar.\n\nSusun urutan keputusan pengelolaan dari sebelum tanam sampai evaluasi setelah tindakan. Bedakan tindakan pencegahan dari tindakan responsif, dan jelaskan kondisi yang akan menjadi alasan untuk mempertimbangkan pestisida.",
+  "label": "Soal 45 — Analisis Kasus: Rencana IPM Satu Musim",
+  "type": "essay",
+  "explanation": "Urutan pengelolaan yang dapat dipertanggungjawabkan adalah:\n\n1. Sebelum tanam — pencegahan. Atur praktik budidaya yang mendukung tanaman sehat dan mengurangi kondisi menguntungkan OPT. Sanitasi lahan, pengelolaan jarak tanam, hara dan air dapat dipilih sesuai masalah kebun. 2. Awal pertumbuhan — identifikasi dan monitoring. Pastikan spesies hama dikenali, lakukan pengamatan berkala, catat tingkat populasi, kerusakan, kondisi tajuk, dan musuh alami. Kenaikan populasi dari minggu ke minggu menjadi sinyal untuk memperhatikan tren, bukan otomatis perintah menyemprot. 3. Pengambilan keputusan — bandingkan dengan ET. Selama populasi masih di bawah ET, pertahankan tindakan pre-emptive seperti sanitasi, perangkap, dan konservasi/introduksi agen hayati yang sesuai. 4. Saat ambang tercapai atau terlampaui — tindakan responsif. Evaluasi taktik hayati dan, bila diperlukan, taktik kimia dengan prinsip least-toxic first. Pestisida dipertimbangkan bila data monitoring dan ambang menunjukkan risiko kerugian ekonomi, bukan sekadar karena hama ditemukan. 5. Setelah tindakan — pemeriksaan keberhasilan. Ulangi pengukuran populasi dan kerusakan, catat respons musuh alami dan tanaman, lalu gunakan hasilnya untuk memperbaiki keputusan berikutnya.\n\nPestisida menjadi opsi ketika ambang tindakan menuntut intervensi dan pilihan yang lebih rendah risikonya tidak memadai untuk situasi tersebut. Pemilihan produk, dosis, dan strategi anti-resistensi harus mengikuti ketentuan label dan kerangka IPM."
+ },
+ {
+  "chapterOrder": 2,
+  "question": "Anda diminta menyusun rancangan sederhana Decision Support System untuk mendukung keputusan pengendalian OPT di tingkat petak. Sistem tidak boleh hanya mengeluarkan rekomendasi berdasarkan satu angka populasi.\n\nTentukan paling sedikit lima kelompok data masukan yang relevan berdasarkan bahan belajar, proses analisis yang perlu dilakukan, serta bentuk keluaran yang seharusnya diberikan kepada pengguna. Jelaskan pula mengapa verifikasi lapangan dan keterampilan pengguna tetap diperlukan.",
+  "label": "Soal 46 — Perancangan DSS: Dari Data ke Rekomendasi",
+  "type": "essay",
+  "explanation": "Rancangan DSS perlu menggabungkan beberapa kelompok data, misalnya:\n\nidentitas OPT dan hasil diagnosis;\n\npopulasi atau tangkapan perangkap dari monitoring berkala;\n\ntingkat kerusakan tanaman;\n\nstadia atau umur tanaman dan stadia hama;\n\ncuaca/iklim dan kondisi mikroklimat;\n\nkeberadaan musuh alami;\n\nambang tindakan atau ET yang relevan;\n\nriwayat tindakan dan hasil pemeriksaan keberhasilan sebelumnya.\n\nProses analisis mencakup pemeriksaan kualitas data, pengenalan tren populasi, pembandingan dengan ambang, pertimbangan stadia tanaman dan hama, serta evaluasi pilihan taktik yang tersedia. Keluaran DSS dapat berupa status risiko, rekomendasi waktu inspeksi berikutnya, pilihan tindakan yang sesuai, alasan rekomendasi, dan peringatan bila kualitas data belum memadai.\n\nDSS bukan pengganti keputusan manusia. Identifikasi lapangan dapat salah, sensor atau perangkap dapat menghasilkan data bias, dan ambang perlu sesuai dengan komoditas serta kondisi setempat. Petani atau penyuluh tetap harus memahami biologi OPT dan mampu memverifikasi rekomendasi sebelum bertindak."
+ },
+ {
+  "chapterOrder": 2,
+  "question": "Sebuah petak telah mendapat tindakan pengendalian setelah populasi hama mencapai ET. Monitoring berikutnya menunjukkan populasi belum menurun. Sebagian petani langsung menyimpulkan bahwa seluruh metode non-kimia tidak efektif dan meminta penyemprotan berulang.\n\nSusun langkah evaluasi sebelum memutuskan tindakan berikutnya. Pertimbangkan ketepatan identifikasi, waktu aplikasi, kesesuaian taktik dengan bioekologi hama, kualitas pelaksanaan, dan kebutuhan mengukur ulang keberhasilan.",
+  "label": "Soal 47 — Evaluasi Kasus: Pengendalian Tidak Menurunkan Populasi",
+  "type": "essay",
+  "explanation": "Sebelum mengulang penyemprotan, evaluasi harus dilakukan secara berurutan:\n\n1. Verifikasi diagnosis. Pastikan organisme yang diamati benar-benar OPT sasaran dan bukan spesies lain atau gangguan abiotik. 2. Periksa data awal dan ambang. Pastikan tindakan pertama memang didasarkan pada monitoring yang representatif dan ambang yang sesuai. 3. Periksa kesesuaian taktik. Cocokkan metode dengan cara makan, lokasi stadia, kisaran inang, dan perilaku hama. Metode yang tidak mencapai stadia sasaran dapat gagal meskipun produk atau alat bekerja sesuai fungsi. 4. Periksa waktu dan pelaksanaan. Tinjau stadia hama ketika tindakan dilakukan, cakupan aplikasi, kalibrasi alat, serta kepatuhan pada ketentuan produk. 5. Evaluasi faktor ekologis. Amati musuh alami, cuaca, pola tanam, dan kemungkinan perpindahan hama dari petak lain. 6. Lakukan pengukuran ulang yang konsisten. Bandingkan populasi dan kerusakan sebelum-sesudah tindakan dengan metode yang sama. 7. Tentukan tindakan lanjutan berdasarkan bukti. Bila diperlukan tindakan tambahan, pilih metode yang paling sesuai dan berisiko lebih rendah; bila terjadi kegagalan kimia, evaluasi mode of action dan resistensi sebelum penggunaan ulang.\n\nKesimpulan bahwa semua metode non-kimia tidak efektif tidak dapat dibuat dari satu kejadian. Kegagalan dapat berasal dari diagnosis, waktu, pemilihan sasaran, cara aplikasi, atau kondisi ekosistem."
+ },
+ {
+  "chapterOrder": 2,
+  "question": "Sebuah kelompok tani telah diberi aplikasi pemantauan OPT, tetapi penggunanya belum memahami identifikasi hama, belum konsisten mencatat populasi, dan tidak memiliki akses pada beberapa teknik pengendalian yang direkomendasikan.\n\nIdentifikasi elemen pendukung IPM yang belum terpenuhi. Ajukan strategi penguatan kapasitas yang menghubungkan sumber daya manusia, ketersediaan teknik, dukungan kebijakan, serta monitoring dan forecasting.\n\nBab 4. Teknik Fisik, Mekanik, dan Agronomis",
+  "label": "Soal 48 — Analisis Kelembagaan: Mengapa IPM Tidak Cukup dengan Teknologi",
+  "type": "essay",
+  "explanation": "Elemen yang belum terpenuhi meliputi:\n\nHuman resource: pengguna belum menguasai identifikasi OPT dan belum konsisten melakukan pencatatan. Perlu pelatihan lapangan/SLPHT, praktik identifikasi, dan pendampingan pencatatan.\n\nAvailable technique: kelompok tani tidak memiliki akses pada seluruh metode yang direkomendasikan. Perlu pemetaan alat, agen hayati, bahan, dan keterampilan yang tersedia; rekomendasi harus mempertimbangkan kelayakan lokal.\n\nPolicy support: perlu dukungan program, kelembagaan, dan kebijakan agar pelatihan, sarana, dan metode PHT dapat diakses secara berkelanjutan.\n\nMonitoring and forecasting/DSS: aplikasi perlu didukung prosedur pengambilan data yang konsisten, interpretasi yang dipahami pengguna, dan prakiraan risiko yang tidak diperlakukan sebagai kepastian.\n\nAction threshold: pengguna harus memahami ambang tindakan dan kaitannya dengan keputusan, bukan sekadar membaca indikator warna atau notifikasi aplikasi.\n\nTeknologi baru memberi manfaat bila disertai kapasitas manusia, teknik yang dapat dijalankan, dukungan kelembagaan, dan data berkualitas. Aplikasi saja tidak menyelesaikan kelemahan identifikasi atau ketiadaan pilihan pengendalian.\n\nBab 4. Teknik Fisik, Mekanik, dan Agronomis"
+ },
+ {
+  "chapterOrder": 3,
+  "question": "Pada tanaman kubis, penyiraman dari atas tajuk menyebabkan cipratan air dan daun tetap basah dalam waktu lama. Di petak tersebut ditemukan peningkatan masalah penyakit yang berkaitan dengan Xanthomonas campestris.\n\nPerubahan praktik yang paling langsung menargetkan dua jalur penyebaran tersebut adalah …",
+  "label": "Soal 49 — Pilihan Ganda: Mengurangi Penyebaran Patogen oleh Irigasi",
+  "type": "choice",
+  "options": [
+   "Meningkatkan frekuensi penyiraman dari atas tajuk.",
+   "Mengarahkan penyiraman ke daerah perakaran dan mengurangi pembasahan tajuk.",
+   "Mempersempit jarak tanam agar daun saling menutupi.",
+   "Menambah pupuk nitrogen tanpa analisis kebutuhan tanaman."
+  ],
+  "answer": 1,
+  "explanation": "Mengarahkan penyiraman ke daerah perakaran mengurangi pembasahan daun (leaf wetness) dan percikan yang dapat memindahkan patogen. Bahan belajar mencontohkan bahwa irigasi melalui cipratan air dapat menyebarkan Xanthomonas campestris pada kubis. Meningkatkan penyiraman dari atas tajuk justru mempertahankan dua jalur risiko tersebut."
+ },
+ {
+  "chapterOrder": 3,
+  "question": "Pada lahan dengan masalah penyakit tular tanah, pengelola ingin menjaga kelembapan tanah dan meningkatkan kondisi yang mendukung mikroba tanah. Jenis mulsa yang paling sesuai dengan mekanisme yang dijelaskan dalam bahan belajar adalah …",
+  "label": "Soal 50 — Pilihan Ganda: Pemilihan Mulsa Berdasarkan Sasaran",
+  "type": "choice",
+  "options": [
+   "Mulsa organik.",
+   "Tidak menggunakan penutup tanah dalam kondisi apa pun.",
+   "Mulsa plastik karena selalu meningkatkan keanekaragaman mikroba tanah.",
+   "Mulsa reflektif karena membunuh seluruh patogen tanah."
+  ],
+  "answer": 0,
+  "explanation": "Mulsa organik dapat menurunkan suhu, menjaga kelembapan, dan mendukung keanekaragaman mikroba yang berhubungan dengan penekanan penyakit tular tanah. Mulsa plastik memiliki mekanisme yang berbeda, antara lain menaikkan suhu, menjaga kelembapan, memantulkan cahaya, dan mengurangi cipratan hujan. Tidak ada dasar untuk menyatakan satu jenis mulsa selalu paling baik untuk semua sasaran."
+ },
+ {
+  "chapterOrder": 3,
+  "question": "Di suatu kebun, penyakit meningkat setelah periode penyiraman intensif. Catatan lapangan menunjukkan tiga kondisi: daun sering basah, air mengalir dari petak yang sakit ke petak sehat, dan beberapa tanaman mengalami kekeringan pada bagian kebun yang jauh dari sumber air.\n\nJelaskan tiga mekanisme berbeda yang dapat menghubungkan pengelolaan air dengan peningkatan gangguan tanaman. Rancang perbaikan tata kelola air yang mengurangi risiko tersebut tanpa mengasumsikan bahwa semua bentuk genangan atau pengeringan selalu menguntungkan.",
+  "label": "Soal 51 — Analisis Kasus: Irigasi sebagai Faktor Risiko Ganda",
+  "type": "essay",
+  "explanation": "Tiga mekanisme yang berbeda adalah:\n\n1. Daun basah dalam waktu lama. Leaf wetness mendukung perkembangan atau perkecambahan patogen tertentu, sehingga pembasahan tajuk yang berulang dapat meningkatkan risiko penyakit. 2. Cipratan dan aliran air. Percikan dari irigasi atau hujan dapat memindahkan patogen, sedangkan aliran air dapat membawa patogen seperti Fusarium dan bakteri dari satu petak ke petak lain. 3. Kekeringan pada sebagian petak. Kekurangan air melemahkan tanaman sehingga lebih rentan terhadap hama dan penyakit. Dengan demikian, pengelolaan air yang buruk dapat meningkatkan risiko melalui kelebihan pembasahan di satu tempat dan kekurangan air di tempat lain.\n\nPerbaikan yang dapat dilakukan meliputi penyiraman ke daerah akar, pengurangan pembasahan tajuk, perbaikan saluran agar limpasan dari petak sakit tidak masuk ke petak sehat, serta pemerataan distribusi air dan pemeliharaan drainase. Genangan tidak boleh diterapkan secara umum sebagai solusi karena efeknya bergantung pada sistem tanaman dan patogen; bahan belajar hanya menyebut bahwa kondisi tergenang pada sawah dapat menekan sebagian besar patogen tanah, bukan bahwa genangan selalu aman."
+ },
+ {
+  "chapterOrder": 3,
+  "question": "Pengelola kebun memasang naungan untuk menurunkan suhu dan meningkatkan vigor tanaman. Setelah pemasangan, beberapa tanaman menunjukkan penurunan gangguan tertentu, tetapi kasus powdery mildew meningkat.\n\nJelaskan bagaimana kedua hasil tersebut dapat terjadi secara bersamaan. Bedakan efek langsung naungan terhadap patogen dan efek tidak langsung melalui perubahan kondisi tanaman. Berikan dasar pengambilan keputusan untuk mempertahankan, mengurangi, atau mengubah tingkat naungan.",
+  "label": "Soal 52 — Analisis Trade-off: Efek Naungan",
+  "type": "essay",
+  "explanation": "Kedua hasil dapat terjadi karena naungan mempunyai efek yang berbeda.\n\nEfek langsung: perubahan suhu dan kelembapan di bawah tajuk dapat membuat kondisi mikroklimat lebih mendukung sebagian patogen. Bahan belajar memberi contoh bahwa powdery mildew dapat menjadi lebih berat pada kondisi ternaungi.\n\nEfek tidak langsung: naungan dapat menurunkan suhu dan meningkatkan kelembapan relatif sehingga vigor tanaman tertentu membaik. Tanaman yang lebih bugar dapat menunjukkan keparahan lebih rendah pada gangguan tertentu, seperti contoh Phyllosticta pada jahe atau petal blight oleh Curvularia pada anggrek.\n\nKeputusan tidak boleh dibuat dengan asumsi bahwa naungan selalu baik atau buruk. Pengelola perlu mengidentifikasi patogen yang dominan, mengukur kondisi mikroklimat, memantau perubahan keparahan setelah tingkat naungan diubah, dan menilai respons tanaman. Naungan dapat dipertahankan atau dikurangi berdasarkan hasil pengamatan setempat, bukan hanya satu contoh penyakit."
+ },
+ {
+  "chapterOrder": 3,
+  "question": "Sebuah unit penyimpanan mengalami masalah jamur pada produk pertanian. Pengelola mempertimbangkan pengaturan kelembapan ruang penyimpanan, pemisahan produk yang rusak, dan penggunaan perangkap serangga.\n\nKlasifikasikan setiap tindakan sebagai teknik fisik atau mekanik sesuai definisi bahan belajar. Jelaskan mekanisme utama masing-masing tindakan dan satu alasan mengapa tindakan-tindakan tersebut dapat saling melengkapi.",
+  "label": "Soal 53 — Klasifikasi dan Aplikasi: Perlakuan Pascapanen",
+  "type": "essay",
+  "explanation": "1. Mengatur kelembapan ruang penyimpanan — teknik fisik. Tindakan ini mengubah faktor fisika lingkungan agar kondisi penyimpanan tidak mendukung perkembangan jamur. 2. Memisahkan atau membuang produk yang rusak — teknik mekanik. Tindakan ini menghilangkan secara langsung bagian/produk terserang agar sumber gangguan tidak terus berada dalam lot penyimpanan. 3. Memasang perangkap serangga — teknik mekanik. Tindakan ini menangkap hama secara langsung untuk menekan atau memantau keberadaannya.\n\nTindakan tersebut saling melengkapi karena pengaturan kelembapan mengubah kondisi lingkungan, pemisahan produk mengurangi sumber masalah yang sudah ada, dan perangkap menangani atau memantau serangga. Satu tindakan tidak menggantikan tindakan lain karena sasaran dan mekanismenya berbeda."
+ },
+ {
+  "chapterOrder": 3,
+  "question": "Pada kebun sayuran, masalah penyakit tular tanah ditemukan bersamaan dengan tingginya kelembapan antar tajuk dan percikan air hujan ke daun bagian bawah. Petani ingin mengurangi ketergantungan pada pestisida.\n\nRancang kombinasi sekurang-kurangnya tiga tindakan agronomis atau mekanik dari bahan belajar. Untuk setiap tindakan, jelaskan sasaran proses ekologis atau jalur penyebaran yang hendak diubah. Hindari memilih teknik hanya karena dianggap selalu menguntungkan; jelaskan kemungkinan trade-off-nya.\n\nBab 5. Varietas Tahan dan Pengendalian Hayati",
+  "label": "Soal 54 — Rancangan Agronomis Terpadu",
+  "type": "essay",
+  "explanation": "Salah satu rancangan yang dapat diterima adalah:\n\n1. Rotasi tanaman dengan tanaman yang tidak mempertahankan organisme perusak yang sama, untuk memutus pest bridge antar musim dan meningkatkan keragaman organisme di lahan. Pilihan tanaman rotasi harus diperiksa agar tidak menjadi inang alternatif bagi OPT sasaran. 2. Mulsa organik untuk mengubah suhu dan kelembapan tanah serta mendukung mikroba tanah yang berpotensi menekan patogen tular tanah. Kondisi kelembapan tetap perlu dipantau agar tidak meningkatkan gangguan lain. 3. Pengelolaan irigasi ke daerah akar agar tajuk tidak terus basah dan percikan air yang membawa patogen berkurang. 4. Penyesuaian jarak tanam untuk memperbaiki sirkulasi udara dan mengurangi kelembapan berlebih antar tajuk, sambil mempertimbangkan kebutuhan komoditas. 5. Sanitasi/pembuangan bagian terserang sebagai tindakan mekanik untuk mengurangi sumber inokulum atau sumber perkembangan OPT.\n\nJawaban yang baik menjelaskan jalur kerja tiap teknik dan mengakui trade-off. Contohnya, mulsa organik membantu kondisi tanah dan mikroba, tetapi kelembapan yang dipertahankan perlu disesuaikan dengan kondisi penyakit; naungan atau jarak tanam juga dapat mengubah mikroklimat dengan dampak yang berbeda pada patogen berbeda.\n\nBab 5. Varietas Tahan dan Pengendalian Hayati"
+ },
+ {
+  "chapterOrder": 4,
+  "question": "Dalam uji dua varietas tanaman, jumlah telur yang diletakkan serangga dewasa pada kedua varietas relatif sama. Namun, larva yang memakan varietas B menunjukkan pertumbuhan lebih lambat dan tingkat kelangsungan hidup lebih rendah dibandingkan larva pada varietas A.\n\nMekanisme resistensi yang paling sesuai untuk menjelaskan hasil tersebut pada varietas B adalah …",
+  "label": "Soal 55 — Pilihan Ganda: Membaca Hasil Uji Resistensi Serangga",
+  "type": "choice",
+  "options": [
+   "Antixenosis.",
+   "Antibiosis.",
+   "Toleransi.",
+   "Hiperparasitisme."
+  ],
+  "answer": 1,
+  "explanation": "Antibiosis. Jumlah telur relatif sama menunjukkan bahwa serangga dewasa tidak secara nyata menghindari varietas B untuk meletakkan telur. Perbedaan muncul setelah larva memakan tanaman: pertumbuhan dan kelangsungan hidup menurun. Pola tersebut konsisten dengan antibiosis, yaitu sifat tanaman yang memengaruhi kelangsungan hidup, pertumbuhan, atau reproduksi hama setelah hama berinteraksi/memakan tanaman."
+ },
+ {
+  "chapterOrder": 4,
+  "question": "Suatu kebun telah memiliki populasi predator lokal. Pengelola mempertahankan margin rumput dan mengurangi gangguan terhadap habitat tersebut agar predator tetap tersedia sepanjang musim.\n\nStrategi pengendalian hayati yang paling tepat untuk tindakan tersebut adalah …",
+  "label": "Soal 56 — Pilihan Ganda: Konservasi Musuh Alami",
+  "type": "choice",
+  "options": [
+   "Inundasi.",
+   "Inokulasi.",
+   "Konservasi.",
+   "Introduksi patogen."
+  ],
+  "answer": 2,
+  "explanation": "Konservasi. Tindakan mempertahankan margin rumput dan habitat agar musuh alami yang sudah ada tetap hidup dan bekerja termasuk konservasi. Inokulasi dan inundasi sama-sama melibatkan pelepasan agen, tetapi konservasi berfokus pada pengelolaan lingkungan untuk mendukung musuh alami lokal."
+ },
+ {
+  "chapterOrder": 4,
+  "question": "Tiga genotipe tanaman diuji terhadap satu jenis serangga. Hasil pengamatan diringkas sebagai berikut:\n\nRata-rata telur per tanaman: Genotipe X = 4; Genotipe Y = 15; Genotipe Z = 15.\n\nKelangsungan hidup larva: Genotipe X = 90%; Genotipe Y = 35%; Genotipe Z = 90%.\n\nBiomassa tanaman saat panen (relatif terhadap kontrol tanpa serangan): Genotipe X = 55%; Genotipe Y = 60%; Genotipe Z = 90%.\n\nGunakan data tersebut untuk mengidentifikasi mekanisme resistensi yang paling mungkin dominan pada setiap genotipe. Jelaskan mengapa satu indikator saja tidak cukup untuk menilai seluruh bentuk resistensi.",
+  "label": "Soal 57 — Analisis Data: Membedakan Tiga Mekanisme Resistensi",
+  "type": "essay",
+  "explanation": "Genotipe X — antixenosis dominan. Jumlah telur jauh lebih rendah dibandingkan Y dan Z. Ini menunjukkan serangga cenderung tidak memilih X untuk peneluran. Data perilaku pilihan perlu dikonfirmasi melalui uji preferensi, misalnya dengan memberikan pilihan beberapa genotipe pada kondisi yang sama.\n\nGenotipe Y — antibiosis dominan. Jumlah telur sama dengan Z, tetapi kelangsungan hidup larva jauh lebih rendah. Artinya, setelah larva memakan atau berinteraksi dengan tanaman, kinerja biologisnya menurun.\n\nGenotipe Z — toleransi dominan. Jumlah telur dan kelangsungan hidup larva sama dengan Y dalam tabel, tetapi biomassa tanaman relatif jauh lebih tinggi. Tanaman tampak lebih mampu mempertahankan pertumbuhan/produksi meskipun mengalami serangan.\n\nSatu indikator tidak cukup karena setiap mekanisme bekerja pada titik berbeda. Preferensi peneluran mengukur antixenosis; kelangsungan hidup atau pertumbuhan hama mengukur antibiosis; sedangkan hasil atau biomassa tanaman pada tingkat serangan tertentu membantu mengukur toleransi. Data tabel mendukung dugaan mekanisme dominan, tetapi uji lanjutan dengan replikasi dan kontrol diperlukan sebelum membuat kesimpulan pemuliaan final."
+ },
+ {
+  "chapterOrder": 4,
+  "question": "Varietas R memiliki resistensi monogenik yang sangat kuat pada awal pelepasan, tetapi beberapa musim kemudian patogen mampu menginfeksi varietas tersebut. Varietas S menunjukkan tingkat resistensi awal yang lebih sedang, tetapi stabil pada beberapa pengujian.\n\nSebagai bagian dari tim pemuliaan, jelaskan strategi jangka menengah yang dapat dipertimbangkan untuk meningkatkan durabilitas resistensi. Hubungkan jawaban dengan perbedaan dasar genetik kedua varietas dan keterbatasan waktu pemuliaan.",
+  "label": "Soal 58 — Analisis Pemuliaan: Mengatasi Breakdown Resistensi",
+  "type": "essay",
+  "explanation": "Varietas R menunjukkan resistensi monogenik: satu gen utama dapat menghasilkan tingkat resistensi tinggi, tetapi patogen dapat menembusnya melalui perubahan yang menghindari pengenalan atau mekanisme resistensi tersebut. Varietas S lebih konsisten dengan resistensi poligenik: banyak gen memberi kontribusi yang lebih kecil, sehingga tingkat resistensi awal dapat lebih sedang tetapi cenderung lebih tahan lama karena patogen perlu mengatasi beberapa mekanisme.\n\nStrategi jangka menengah dapat meliputi:\n\n1. mengidentifikasi sumber resistensi tambahan dengan mekanisme yang berbeda; 2. mempertimbangkan penumpukan/piramidisasi gen resistensi agar patogen tidak mudah menembus satu penghalang saja; 3. mempertahankan atau mengembangkan latar belakang resistensi poligenik untuk durabilitas; 4. melakukan pengujian pada beberapa isolat atau populasi patogen dan beberapa lingkungan; 5. memantau perubahan tingkat resistensi setelah varietas digunakan di lapangan.\n\nPerencanaan harus memperhitungkan waktu pemuliaan yang panjang. Bahan belajar mencatat bahwa pengembangan varietas dapat memerlukan sekitar 5–6 tahun untuk padi dan sekitar 18 tahun untuk kelapa sawit. Karena itu, keputusan pemuliaan perlu mempertimbangkan umur program, kebutuhan pengguna, serta kemungkinan perubahan populasi patogen."
+ },
+ {
+  "chapterOrder": 4,
+  "question": "Dalam percobaan antagonisme, peneliti memperoleh tiga hasil: (1) hifa Trichoderma tumbuh menempel dan melilit hifa patogen; (2) filtrat kultur Trichoderma menghambat pertumbuhan patogen walaupun kedua organisme tidak bersentuhan; dan (3) pada media dengan nutrisi terbatas, Trichoderma lebih dahulu menguasai ruang tumbuh.\n\nIdentifikasi mekanisme pengendalian hayati yang ditunjukkan oleh setiap hasil. Jelaskan satu mekanisme tambahan yang dapat bekerja melalui tanaman inang, bukan melalui kontak langsung dengan patogen.",
+  "label": "Soal 59 — Analisis Mekanisme: Bukti Kerja Agen Hayati",
+  "type": "essay",
+  "explanation": "1. Hifa Trichoderma menempel dan melilit hifa patogen: hiperparasitisme/mikoparasitisme, yaitu agen hayati menyerang patogen secara langsung. 2. Filtrat kultur menghambat patogen tanpa kontak: antibiosis, karena senyawa yang dihasilkan agen menghambat patogen tanpa perlu kontak fisik langsung. 3. Agen lebih dahulu menguasai ruang ketika nutrisi terbatas: kompetisi, yaitu agen hayati mengungguli patogen dalam memperoleh nutrisi, ruang, atau tempat infeksi. 4. Mekanisme tambahan melalui tanaman: resistensi terinduksi (ISR/SAR). Agen hayati mengaktifkan sistem pertahanan internal tanaman sehingga tanaman merespons serangan berikutnya dengan lebih baik. Mekanisme ini tidak mensyaratkan agen hayati membunuh patogen melalui kontak langsung."
+ },
+ {
+  "chapterOrder": 4,
+  "question": "Sebuah kebun mengalami penyakit tular tanah. Pengelola ingin menggunakan Trichoderma atau PGPR, mempertahankan mikroba antagonis lokal, dan mengurangi penggunaan pestisida yang dapat mengganggu organisme bermanfaat. Namun, efektivitas agen hayati di lapangan diperkirakan tidak selalu konsisten.\n\nSusun rancangan pengendalian hayati yang menggabungkan introduksi agen dan pengelolaan habitat. Tentukan indikator keberhasilan, faktor lingkungan yang perlu dicatat, serta cara menjelaskan kepada petani mengapa efektivitas lapangan dapat berbeda dari hasil uji laboratorium atau greenhouse.\n\nBab 6. Pengendalian Kimiawi",
+  "label": "Soal 60 — Rancangan Pengendalian Hayati di Lapangan",
+  "type": "essay",
+  "explanation": "Rancangan dapat menggabungkan dua lapisan tindakan:\n\nIntroduksi agen hayati: aplikasikan Trichoderma atau PGPR yang sesuai dengan sasaran penyakit tular tanah dan cara aplikasi yang benar. Catat produk/isolat, waktu dan lokasi aplikasi, kondisi tanah, serta kepadatan atau indikator keberadaan agen jika fasilitas memungkinkan.\n\nPengelolaan habitat: gunakan mulsa organik, pupuk organik, atau amandemen yang sesuai untuk mendukung mikroba antagonis lokal. Pertahankan kondisi tanah dan praktik budidaya yang mendukung tanaman sehat.\n\nKonservasi lingkungan hayati: hindari praktik yang tidak diperlukan dan berpotensi mengganggu organisme bermanfaat. Bila pestisida memang harus digunakan, perhatikan kompatibilitasnya dengan agen hayati yang diterapkan.\n\nIndikator keberhasilan meliputi perubahan kejadian/keparahan penyakit, pertumbuhan dan kondisi tanaman, hasil panen, serta konsistensi kinerja agen pada beberapa waktu pengamatan. Faktor lingkungan yang dicatat mencakup kelembapan dan kondisi tanah, suhu/mikroklimat, kondisi tanaman, kepadatan patogen, serta cara aplikasi.\n\nEfektivitas di lapangan dapat lebih moderat daripada di laboratorium atau greenhouse karena agen hayati merupakan organisme hidup yang dipengaruhi lingkungan dan interaksi biologis. Hasil lapangan juga dipengaruhi kualitas formulasi, penyimpanan, waktu aplikasi, kompetisi dengan mikroba lain, dan keterampilan pengguna. Karena itu, agen hayati harus dinilai sebagai alat pengelolaan populasi dalam IPM, bukan sebagai penghapus penyakit secara seketika.\n\nBab 6. Pengendalian Kimiawi"
+ },
+ {
+  "chapterOrder": 5,
+  "question": "Suatu hama pengisap berada terutama pada permukaan bawah daun. Penyemprotan hanya mengenai permukaan atas daun. Produk yang tersedia diketahui mampu menembus jaringan daun dari satu sisi ke sisi lain, tetapi tidak ditranslokasikan ke seluruh tanaman.\n\nMode pergerakan produk yang paling sesuai dengan karakter tersebut adalah …",
+  "label": "Soal 61 — Pilihan Ganda: Memilih Mode Pergerakan Pestisida",
+  "type": "choice",
+  "options": [
+   "Kontak.",
+   "Sistemik.",
+   "Translaminar.",
+   "Volatil."
+  ],
+  "answer": 2,
+  "explanation": "Translaminar. Produk translaminar menembus jaringan daun dari satu permukaan ke permukaan lain dan membentuk reservoir lokal. Karakter ini sesuai dengan situasi ketika semprotan mengenai permukaan atas, sedangkan hama berada di bawah daun. Produk sistemik berbeda karena diserap dan ditranslokasikan melalui sistem vaskular ke jaringan tanaman."
+ },
+ {
+  "chapterOrder": 5,
+  "question": "Sebuah produk pestisida berbentuk butiran kasar yang menurut label diaplikasikan langsung ke tanah tanpa dicampur air. Kode formulasi yang paling sesuai dengan deskripsi bahan belajar adalah …",
+  "label": "Soal 62 — Pilihan Ganda: Membaca Formulasi",
+  "type": "choice",
+  "options": [
+   "EC.",
+   "WP.",
+   "WG.",
+   "G/GR."
+  ],
+  "answer": 3,
+  "explanation": "G/GR. Bahan belajar mendeskripsikan formulasi granule sebagai butiran kasar yang diaplikasikan langsung ke tanah tanpa dicampur air. EC, WP, dan WG merupakan formulasi yang digunakan dalam campuran atau dispersi sesuai karakter masing-masing."
+ },
+ {
+  "chapterOrder": 5,
+  "question": "Pada generasi hama pertama, petani menggunakan produk A dengan nomor grup IRAC 3A. Pada generasi berikutnya, petani berencana menggunakan produk B dari perusahaan berbeda, tetapi label produk B juga menunjukkan grup IRAC 3A. Produk C memiliki nomor grup IRAC 1A dan terdaftar untuk sasaran yang sama.\n\nEvaluasi rencana petani. Jelaskan apakah pergantian merek dari A ke B sudah merupakan rotasi mode of action. Kemudian uraikan pertimbangan yang harus dipenuhi sebelum produk C dipilih.",
+  "label": "Soal 63 — Analisis Kasus: Rotasi Mode of Action",
+  "type": "essay",
+  "explanation": "Pergantian dari produk A ke produk B belum merupakan rotasi mode of action karena keduanya berada pada grup IRAC 3A, walaupun merek atau produsennya berbeda. Dua merek berbeda dengan grup MoA sama tetap memberikan tekanan seleksi pada mekanisme kerja yang sama.\n\nProduk C yang berada pada grup IRAC 1A dapat menjadi kandidat rotasi karena nomor grupnya berbeda dari 3A. Namun, sebelum memilihnya, petani harus memastikan:\n\nproduk terdaftar dan labelnya mencakup OPT serta komoditas sasaran;\n\nidentifikasi hama benar dan ambang tindakan telah tercapai;\n\nmode pergerakan produk sesuai lokasi hama, misalnya sistemik atau translaminar jika sasaran tersembunyi pada jaringan/permukaan bawah daun;\n\ndosis, konsentrasi, volume aplikasi, interval, dan ketentuan keselamatan mengikuti label;\n\nproduk tidak menimbulkan risiko yang tidak dapat diterima terhadap tanaman, petani, konsumen, dan organisme non-target;\n\nrotasi dilakukan dengan mempertimbangkan kelompok MoA pada generasi hama, bukan hanya mengganti nama dagang.\n\nNomor grup berbeda bukan satu-satunya kriteria pemilihan. Kesesuaian sasaran, label, keamanan, dan kebutuhan IPM tetap harus diperiksa."
+ },
+ {
+  "chapterOrder": 5,
+  "question": "Dua hasil uji toksikologi tersedia. Senyawa P memiliki nilai LD50 sebesar 40 mg/kg bobot badan pada hewan uji. Senyawa Q memiliki nilai LC50 sebesar 2 mg/L pada medium paparan dengan periode tertentu.\n\nJelaskan arti masing-masing nilai dan mengapa angka 40 dan 2 tidak dapat dibandingkan langsung untuk menyatakan senyawa mana yang lebih toksik. Sebutkan informasi rancangan uji yang masih harus diketahui untuk interpretasi yang benar.",
+  "label": "Soal 64 — Interpretasi Toksikologi: LD50 dan LC50",
+  "type": "essay",
+  "explanation": "LD50 senyawa P = 40 mg/kg bobot badan berarti dosis yang menyebabkan kematian 50% populasi uji pada kondisi pengujian yang ditentukan, dinyatakan relatif terhadap bobot badan. LC50 senyawa Q = 2 mg/L berarti konsentrasi pada medium paparan (misalnya udara atau air) yang menyebabkan kematian 50% populasi uji selama periode paparan tertentu.\n\nAngka 40 dan 2 tidak dapat dibandingkan langsung karena besaran dan jalur paparannya berbeda: LD50 adalah dosis per bobot badan, sedangkan LC50 adalah konsentrasi per volume medium dan terkait waktu paparan. Untuk interpretasi diperlukan informasi spesies dan karakteristik organisme uji, rute paparan, durasi, kondisi uji, metode analisis, serta ketidakpastian hasil. Perbandingan toksisitas harus dilakukan menggunakan data yang benar-benar sebanding, bukan hanya membandingkan angka nominal."
+ },
+ {
+  "chapterOrder": 5,
+  "question": "Sebuah produk pestisida formulasi WG mengandung 40% bahan aktif. Label hipotetis untuk soal ini menetapkan dosis produk sebesar 0,75 kg/ha. Volume aplikasi yang digunakan adalah 250 L/ha dan kapasitas tangki sprayer adalah 20 L.\n\nHitung:\n\n1. dosis bahan aktif dalam kg/ha; 2. konsentrasi bahan aktif dalam g/L larutan semprot; 3. jumlah produk formulasi yang harus dimasukkan ke satu tangki 20 L; dan 4. luas lahan yang secara teoritis dapat dicakup oleh satu tangki.\n\nTunjukkan rumus, substitusi angka, satuan, dan pemeriksaan kewajaran hasil. Angka label pada soal ini merupakan data latihan, bukan rekomendasi penggunaan produk nyata.",
+  "label": "Soal 65 — Perhitungan: Dosis Produk, Bahan Aktif, dan Kalibrasi Tangki",
+  "type": "essay",
+  "explanation": "Diketahui:\n\nFraksi bahan aktif = 40% = 0,40.\n\nDosis produk = 0,75 kg produk/ha.\n\nVolume aplikasi = 250 L/ha.\n\nKapasitas tangki = 20 L.\n\n1. Dosis bahan aktif\n\nJadi dosis bahan aktif adalah 0,30 kg/ha atau 300 g/ha.\n\n2. Konsentrasi bahan aktif dalam larutan semprot\n\nJadi konsentrasi bahan aktif adalah 1,2 g/L.\n\n3. Produk formulasi per tangki 20 L\n\nDosis produk per volume semprot:\n\nKebutuhan produk per tangki:\n\nJadi kebutuhan produk formulasi adalah 60 g per tangki 20 L.\n\n4. Luas lahan yang dicakup satu tangki\n\nJadi satu tangki secara teoritis mencakup 0,08 ha atau 800 m².\n\nPemeriksaan kewajaran: 0,08 ha adalah 8% dari satu hektare. Maka kebutuhan produk per tangki juga 8% dari 0,75 kg/ha, yaitu 0,06 kg atau 60 g. Hasil ini konsisten. Perhitungan ini hanya latihan matematika berdasarkan label hipotetis; aplikasi nyata harus mengikuti label resmi, kalibrasi alat, dan ketentuan keselamatan."
+ },
+ {
+  "chapterOrder": 5,
+  "question": "Populasi hama pengisap pada satu petak telah mencapai ambang tindakan. Hama banyak ditemukan di bawah permukaan daun. Pada aplikasi sebelumnya, petani menggunakan produk dengan grup IRAC 3A. Petani memiliki pilihan produk yang berbeda mode pergerakan dan nomor grupnya, tetapi belum mengevaluasi keberhasilan aplikasi sebelumnya.\n\nSusun urutan pengambilan keputusan sebelum aplikasi berikutnya. Bahas verifikasi sasaran, kesesuaian mode pergerakan produk, rotasi mode of action, ketepatan dosis dan volume, perlindungan organisme non-target, serta pemeriksaan keberhasilan setelah aplikasi.\n\nBab 7. Soal Berbasis Identifikasi Visual (Lintas Bab)",
+  "label": "Soal 66 — Rancangan Keputusan: Pengendalian Kimia yang Terintegrasi",
+  "type": "essay",
+  "explanation": "Urutan keputusan yang disarankan adalah:\n\n1. Verifikasi sasaran dan kondisi lapangan. Pastikan identitas hama, stadia, tingkat populasi, tingkat kerusakan, dan bahwa ambang tindakan benar-benar tercapai. Catat pula musuh alami dan kondisi tanaman. 2. Periksa kesesuaian mode pergerakan. Karena hama banyak berada di bawah daun, produk kontak saja berisiko tidak mencapai sasaran bila cakupan semprot tidak memadai. Produk translaminar dapat menembus dari permukaan atas ke bawah daun, sedangkan produk sistemik dapat ditranslokasikan melalui jaringan tanaman. Pilihan akhir harus mengikuti label dan sasaran produk. 3. Terapkan rotasi mode of action. Aplikasi sebelumnya menggunakan grup IRAC 3A. Untuk mengelola resistensi, evaluasi produk dari grup berbeda yang terdaftar untuk sasaran, bukan sekadar merek berbeda dengan grup yang sama. 4. Validasi keputusan produk. Periksa bahan aktif, formulasi, sasaran, dosis, konsentrasi, volume aplikasi, kompatibilitas alat, dan semua ketentuan label. Jangan menaikkan dosis atau frekuensi di luar label untuk mengatasi kegagalan yang belum didiagnosis. 5. Kurangi paparan non-target dan risiko manusia. Pertahankan prinsip least-toxic first, gunakan tindakan kimia hanya saat dibutuhkan, ikuti alat pelindung diri dan prosedur keselamatan, serta hindari paparan yang tidak perlu terhadap musuh alami, lingkungan, petani, dan konsumen. 6. Lakukan aplikasi secara tepat dan terdokumentasi. Catat waktu, kondisi cuaca, alat, volume, dosis, lokasi, serta grup MoA yang digunakan. 7. Periksa keberhasilan. Monitoring ulang populasi dan kerusakan dengan metode yang konsisten. Bila hasil tidak sesuai harapan, evaluasi diagnosis, cakupan, waktu, kondisi lingkungan, dan kemungkinan resistensi sebelum menetapkan tindakan berikutnya.\n\nDengan alur ini, pengendalian kimia tetap menjadi bagian dari IPM, tetapi keputusan dan pelaksanaannya didasarkan pada data serta evaluasi, bukan penyemprotan berulang secara otomatis."
+ }
+]

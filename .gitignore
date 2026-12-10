@@ -1,3 +1,6 @@
 /node_modules/
 /mysrc/
 server.log
+.prettierrc
+/.vscode/
+instruction.json

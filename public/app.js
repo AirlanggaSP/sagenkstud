@@ -255,17 +255,121 @@
     let index = 0;
     let correct = 0;
     let wrong = 0;
+    let fillCorrect = 0;
+    let fillReviewed = 0;
+    let essayReviewed = 0;
     let answered = false;
     const chapterSelect = document.getElementById("quiz-chapter-select");
+    const escapeHtml = value => String(value).replace(/[&<>"']/g, character => ({
+      "&": "&amp;",
+      "<": "&lt;",
+      ">": "&gt;",
+      '"': "&quot;",
+      "'": "&#39;"
+    })[character]);
+
+    function appendNextButton(feedback) {
+      const next = document.createElement("button");
+      next.type = "button";
+      next.className = "btn";
+      next.textContent = index + 1 < filteredQuiz.length ? "Soal berikutnya" : "Lihat hasil";
+      next.addEventListener("click", () => {
+        if (index + 1 < filteredQuiz.length) {
+          index++;
+          show();
+        } else {
+          result();
+        }
+      });
+      feedback.appendChild(next);
+    }
+
+    function resetScores() {
+      correct = 0;
+      wrong = 0;
+      fillCorrect = 0;
+      fillReviewed = 0;
+      essayReviewed = 0;
+    }
+
+    function normalizeBlank(value) {
+      return String(value).trim().replace(/\s+/g, "").replace(/["'`]/g, "").toLowerCase();
+    }
 
     function show() {
       answered = false;
       const question = filteredQuiz[index];
       if (qmeta) qmeta.textContent = `SOAL LATIHAN · ${index + 1} / ${filteredQuiz.length}`;
+      const label = question.label
+        ? `<p class="quiz-question-label">${escapeHtml(question.label)}</p>`
+        : "";
+      const image = question.image
+        ? `<figure class="quiz-question-image"><img src="${escapeHtml(question.image)}" alt="${escapeHtml(question.imageAlt || "Ilustrasi soal")}"></figure>`
+        : "";
+      const progress = `<div class="quiz-progress"><div style="width:${Math.round(index / filteredQuiz.length * 100)}%"></div></div>`;
+      if (question.type === "code-fill") {
+        const code = escapeHtml(question.code).replace(/___(\d+)___/g, (_, number) =>
+          `<input class="code-blank-input" data-blank-index="${number}" aria-label="Isian ${number}" autocomplete="off" spellcheck="false">`
+        );
+        qa.innerHTML =
+          progress + label + image +
+          `<h2 class="quiz-question">${escapeHtml(question.question)}</h2>` +
+          `<pre class="quiz-code-block"><code>${code}</code></pre>` +
+          `<button id="quiz-check-blanks" type="button" class="btn">Periksa isian</button>` +
+          `<div id="quiz-feedback" class="quiz-feedback" hidden></div>`;
+        document.getElementById("quiz-check-blanks").addEventListener("click", () => {
+          if (answered) return;
+          answered = true;
+          const blankEntries = Object.entries(question.blanks || {});
+          const missed = [];
+          let correctBlanks = 0;
+          blankEntries.forEach(([number, expected]) => {
+            const input = qa.querySelector(`[data-blank-index="${number}"]`);
+            const isCorrect = normalizeBlank(input.value) === normalizeBlank(expected);
+            input.disabled = true;
+            input.classList.add(isCorrect ? "correct" : "incorrect");
+            input.setAttribute("aria-invalid", isCorrect ? "false" : "true");
+            if (isCorrect) correctBlanks++;
+            else missed.push(`${number}: ${expected}`);
+          });
+          fillReviewed++;
+          if (correctBlanks === blankEntries.length) fillCorrect++;
+          const feedback = document.getElementById("quiz-feedback");
+          feedback.hidden = false;
+          feedback.innerHTML =
+            `<strong>${correctBlanks} dari ${blankEntries.length} isian benar.</strong>` +
+            (missed.length
+              ? `<p>Isian yang perlu ditinjau: ${escapeHtml(missed.join("; "))}</p>`
+              : "") +
+            (question.explanation ? `<p>${escapeHtml(question.explanation)}</p>` : "");
+          appendNextButton(feedback);
+        });
+        return;
+      }
+
+      if (question.type === "essay") {
+        qa.innerHTML =
+          progress + label + image +
+          `<h2 class="quiz-question">${escapeHtml(question.question).replace(/\n/g, "<br>")}</h2>` +
+          `<p class="quiz-essay-instruction">Coba susun jawaban terlebih dahulu, lalu lihat contoh jawaban.</p>` +
+          `<button id="quiz-reveal-answer" type="button" class="btn">Lihat contoh jawaban</button>` +
+          `<div id="quiz-feedback" class="quiz-feedback" hidden></div>`;
+        document.getElementById("quiz-reveal-answer").addEventListener("click", event => {
+          event.currentTarget.remove();
+          const feedback = document.getElementById("quiz-feedback");
+          feedback.hidden = false;
+          feedback.innerHTML =
+            `<strong>Contoh jawaban</strong><p>${escapeHtml(question.explanation || "").replace(/\n/g, "<br>")}</p>`;
+          essayReviewed++;
+          appendNextButton(feedback);
+        });
+        return;
+      }
+
       qa.innerHTML =
-        `<div class="quiz-progress"><div style="width:${Math.round(index / filteredQuiz.length * 100)}%"></div></div>` +
-        `<h2 class="quiz-question">${question.question}</h2>` +
-        `<div class="quiz-options">${question.options.map((option, optionIndex) => `<button type="button" class="quiz-opt" data-index="${optionIndex}">${"ABCD"[optionIndex]}. ${option}</button>`).join("")}</div>` +
+        progress + label + image +
+        `<h2 class="quiz-question">${escapeHtml(question.question).replace(/\n/g, "<br>")}</h2>` +
+        `<div class="quiz-options">${question.options.map((option, optionIndex) => `<button type="button" class="quiz-opt" data-index="${optionIndex}">${"ABCD"[optionIndex]}. ${escapeHtml(option)}</button>`).join("")}</div>` +
         `<div id="quiz-feedback" class="quiz-feedback" hidden></div>`;
       qa.querySelectorAll(".quiz-opt").forEach(button => {
         button.addEventListener("click", () => answer(Number(button.dataset.index)));
@@ -288,31 +392,24 @@
       const feedback = document.getElementById("quiz-feedback");
       feedback.hidden = false;
       if (!correctAnswer) feedback.classList.add("incorrect");
-      feedback.innerHTML = `<strong>${correctAnswer ? "Benar!" : `Belum tepat — kunci: ${"ABCD"[question.answer]}.`}</strong> ${question.explanation || ""}`;
-      const next = document.createElement("button");
-      next.type = "button";
-      next.className = "btn";
-      next.textContent = index + 1 < filteredQuiz.length ? "Soal berikutnya" : "Lihat hasil";
-      next.addEventListener("click", () => {
-        if (index + 1 < filteredQuiz.length) {
-          index++;
-          show();
-        } else {
-          result();
-        }
-      });
-      feedback.appendChild(next);
+      feedback.innerHTML = `<strong>${correctAnswer ? "Benar!" : `Belum tepat — kunci: ${"ABCD"[question.answer]}.`}</strong> ${escapeHtml(question.explanation || "")}`;
+      appendNextButton(feedback);
     }
 
     function result() {
       if (qmeta) qmeta.textContent = "HASIL LATIHAN";
+      const choiceCount = filteredQuiz.filter(question => question.type === "choice").length;
+      const resultSummary =
+        `<div class="quiz-result-grid"><div><strong>${correct} / ${choiceCount}</strong><span>Benar (pilihan ganda)</span></div>` +
+        `<div><strong>${fillCorrect} / ${fillReviewed}</strong><span>Isian kode tuntas</span></div>` +
+        `<div><strong>${essayReviewed}</strong><span>Uraian ditinjau</span></div>` +
+        `<div><strong>${wrong}</strong><span>Pilihan ganda salah</span></div></div>`;
       qa.innerHTML =
-        `<div class="quiz-result-grid"><div><strong>${correct} / ${filteredQuiz.length}</strong><span>Skor</span></div><div><strong>${Math.round(correct / filteredQuiz.length * 100)}%</strong><span>Akurasi</span></div><div><strong>${wrong}</strong><span>Salah</span></div></div>` +
+        resultSummary +
         `<button id="qagain" type="button" class="btn">Ulangi latihan ini</button>`;
       document.getElementById("qagain").addEventListener("click", () => {
         index = 0;
-        correct = 0;
-        wrong = 0;
+        resetScores();
         show();
       });
     }
@@ -327,8 +424,7 @@
           filteredQuiz = targetChapter ? targetChapter.quiz.map(q => ({ ...q, chapterTitle: targetChapter.title, chapterOrder: targetChapter.order })) : allQuiz;
         }
         index = 0;
-        correct = 0;
-        wrong = 0;
+        resetScores();
         show();
       });
     }
@@ -336,8 +432,138 @@
     show();
   }
 
+  function initPlaygroundTasks() {
+    const workspace = document.querySelector(".playground-workspace");
+    const subject = readSubject();
+    if (!workspace || !subject || !subject.playgroundAssignments) return;
+
+    const assignments = subject.playgroundAssignments;
+    const taskButtons = Array.from(workspace.querySelectorAll("[data-playground-task]"));
+    const chapter = document.getElementById("playground-task-chapter");
+    const type = document.getElementById("playground-task-type");
+    const title = document.getElementById("playground-task-title");
+    const instruction = document.getElementById("playground-task-instruction");
+    const answer = document.getElementById("playground-answer");
+    const assessButton = document.getElementById("playground-assess");
+    const feedback = document.getElementById("playground-feedback");
+    const drafts = new Map();
+    let selected = assignments[0];
+    let requestPending = false;
+
+    function selectAssignment(assignment) {
+      if (selected) drafts.set(selected.id, answer.value);
+      selected = assignment;
+      taskButtons.forEach(button => {
+        const active = button.dataset.playgroundTask === assignment.id;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      chapter.textContent = assignment.chapterTitle;
+      type.textContent = assignment.type === "case" ? "Studi kasus" : "Implementasi";
+      title.textContent = assignment.label;
+      instruction.textContent = assignment.question;
+      answer.value = drafts.get(assignment.id) || "";
+      feedback.hidden = true;
+      feedback.replaceChildren();
+      feedback.classList.remove("incorrect");
+      assessButton.textContent = "Nilai solusi";
+      assessButton.disabled = false;
+    }
+
+    taskButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        const assignment = assignments.find(item => item.id === button.dataset.playgroundTask);
+        if (assignment && assignment.id !== selected.id) selectAssignment(assignment);
+      });
+    });
+
+    assessButton.addEventListener("click", async () => {
+      if (requestPending) return;
+      const submittedAnswer = answer.value.trim();
+      if (!submittedAnswer) {
+        answer.focus();
+        return;
+      }
+
+      requestPending = true;
+      assessButton.disabled = true;
+      feedback.hidden = false;
+      feedback.classList.remove("incorrect");
+      feedback.textContent = "Menilai solusi...";
+      try {
+        const response = await fetch(`/api/subject/${encodeURIComponent(subject.slug)}/assessment`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id: selected.id, answer: submittedAnswer })
+        });
+        const assessment = await response.json();
+        if (!response.ok) throw new Error(assessment.error || "Penilaian gagal.");
+
+        const score = document.createElement("strong");
+        score.textContent = `Skor parameter: ${assessment.score}/100`;
+        const dimensions = document.createElement("ul");
+        dimensions.className = "assessment-dimensions";
+        assessment.dimensions.forEach(dimension => {
+          const item = document.createElement("li");
+          item.textContent = `${dimension.name}: ${dimension.score}%`;
+          dimensions.appendChild(item);
+        });
+        const suggestionsTitle = document.createElement("strong");
+        suggestionsTitle.textContent = "Saran perbaikan";
+        const suggestions = document.createElement("ul");
+        assessment.suggestions.forEach(suggestion => {
+          const item = document.createElement("li");
+          item.textContent = suggestion;
+          suggestions.appendChild(item);
+        });
+        const note = document.createElement("p");
+        note.className = "assessment-note";
+        note.textContent = assessment.note;
+        feedback.replaceChildren(score, dimensions, suggestionsTitle, suggestions, note);
+        assessButton.textContent = "Nilai ulang";
+      } catch (error) {
+        feedback.classList.add("incorrect");
+        feedback.textContent = `Penilaian tidak berhasil: ${error.message}`;
+      } finally {
+        requestPending = false;
+        assessButton.disabled = false;
+      }
+    });
+
+    answer.addEventListener("input", () => {
+      drafts.set(selected.id, answer.value);
+    });
+  }
+
+  function initThemeToggle() {
+    const root = document.documentElement;
+    const toggles = document.querySelectorAll(".theme-switch__checkbox");
+    if (!toggles.length) return;
+
+    function applyTheme(theme) {
+      root.dataset.theme = theme;
+      toggles.forEach(toggle => { toggle.checked = theme === "dark"; });
+    }
+
+    const storedTheme = root.dataset.theme === "dark" ? "dark" : "light";
+    applyTheme(storedTheme);
+    toggles.forEach(toggle => {
+      toggle.addEventListener("change", () => {
+        const theme = toggle.checked ? "dark" : "light";
+        applyTheme(theme);
+        try {
+          localStorage.setItem("sagenk-stud-theme", theme);
+        } catch (error) {
+          console.warn("Preferensi tema tidak dapat disimpan.", error);
+        }
+      });
+    });
+  }
+
   initCourseTabs();
   initMateriLayout();
   initFlashcard();
   initQuiz();
+  initPlaygroundTasks();
+  initThemeToggle();
 })();

@@ -4,23 +4,143 @@ const path = require('path')
 
 const app = express()
 const PORT = process.env.PORT || 3000
-const ROOT = process.cwd()
+const ROOT = path.resolve(__dirname)
 const MANIFEST = JSON.parse(
   fs.readFileSync(path.join(ROOT, 'contents', 'manifest.json'), 'utf8')
 )
 
 app.use(express.static(path.join(ROOT, 'public')))
+app.use(express.json({ limit: '128kb' }))
 
 // Subject lookup by slug
 const subjectsBySlug = {}
 for (const s of MANIFEST.subjects) subjectsBySlug[s.slug] = s
+
+function publicSubject(subject) {
+  const { assessmentParams, ...publicData } = subject
+  return publicData
+}
+
+function scoreParameterizedAnswer(answer, params) {
+  const code = answer
+    .replace(/#[^\n]*/g, ' ')
+    .replace(
+      /"""[\s\S]*?"""|'''[\s\S]*?'''|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'/g,
+      ' '
+    )
+  const answerTokens = new Set(
+    (code.match(/[A-Za-z_]\w*/g) || []).map((token) => token.toLowerCase())
+  )
+  const expectedTokens = params.referenceTokens.map((token) =>
+    token.toLowerCase()
+  )
+  const matchedTokens = expectedTokens.filter((token) =>
+    answerTokens.has(token)
+  ).length
+  const coverage = expectedTokens.length
+    ? matchedTokens / expectedTokens.length
+    : 0
+
+  const answerFeatures = new Set(
+    params.featurePatterns
+      .filter(([, source]) => new RegExp(source).test(code))
+      .map(([name]) => name)
+  )
+  const expectedFeatures = params.expectedFeatures
+  const structure = expectedFeatures.length
+    ? expectedFeatures.filter((name) => answerFeatures.has(name)).length /
+      expectedFeatures.length
+    : 0
+  const robustnessFeatures = expectedFeatures.filter((name) =>
+    ['penanganan error', 'validasi/logging'].includes(name)
+  )
+  const robustness = robustnessFeatures.length
+    ? robustnessFeatures.filter((name) => answerFeatures.has(name)).length /
+      robustnessFeatures.length
+    : 0.7
+  const answerLines = code.split(/\r?\n/).filter((line) => line.trim()).length
+  const completeness = Math.min(
+    1,
+    answerLines / Math.max(1, Math.ceil(params.referenceLineCount * 0.65))
+  )
+  const dimensions = [
+    { name: 'Cakupan kebutuhan', value: coverage, weight: 0.45 },
+    { name: 'Struktur solusi', value: structure, weight: 0.25 },
+    { name: 'Ketahanan', value: robustness, weight: 0.2 },
+    { name: 'Kelengkapan jawaban', value: completeness, weight: 0.1 },
+  ]
+  const score = Math.round(
+    dimensions.reduce(
+      (total, dimension) => total + dimension.value * dimension.weight,
+      0
+    ) * 100
+  )
+  const suggestions = []
+  if (coverage < 0.6) {
+    suggestions.push(
+      'Periksa kembali apakah seluruh kebutuhan utama pada instruksi sudah tercakup.'
+    )
+  }
+  if (structure < 0.6) {
+    suggestions.push(
+      'Rapikan solusi menjadi alur pengolahan yang runtut dan mudah ditinjau.'
+    )
+  }
+  if (robustness < 0.6) {
+    suggestions.push(
+      'Tambahkan pemeriksaan untuk data tidak valid, berkas bermasalah, atau kondisi tepi yang relevan.'
+    )
+  }
+  if (completeness < 0.6) {
+    suggestions.push(
+      'Lengkapi jawaban dengan proses dan keluaran yang diminta.'
+    )
+  }
+  if (!suggestions.length) {
+    suggestions.push(
+      'Jawaban sudah mencakup banyak parameter yang dinilai; tinjau kembali detail keluaran dan kondisi tepinya.'
+    )
+  }
+
+  return {
+    score,
+    dimensions: dimensions.map((dimension) => ({
+      name: dimension.name,
+      score: Math.round(dimension.value * 100),
+    })),
+    suggestions,
+    note: 'Penilaian otomatis membandingkan parameter dan struktur; kode tidak dijalankan dan skor bukan penilaian mutlak.',
+  }
+}
+
+function themeToggle() {
+  return `
+    <label class="theme-switch">
+      <span class="theme-switch-label">Tema</span>
+      <input class="theme-switch__checkbox" type="checkbox" aria-label="Gunakan mode gelap">
+      <span class="theme-switch__container" aria-hidden="true">
+        <span class="theme-switch__stars">
+          <svg viewBox="0 0 100 50" role="presentation"><path d="M66 9l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5zm17 13l1.5 3.5L88 27l-3.5 1.5L83 32l-1.5-3.5L78 27l3.5-1.5L83 22zm-31-8l1 2.5 2.5 1-2.5 1L52 21l-1-2.5-2.5-1 2.5-1 1-2.5z"/></svg>
+        </span>
+        <span class="theme-switch__clouds">
+          <svg viewBox="0 0 100 50" role="presentation"><path d="M23 35h34a10 10 0 0 0 0-20 15 15 0 0 0-28-2 11 11 0 0 0-6 22z"/></svg>
+        </span>
+        <span class="theme-switch__sun-moon">
+          <svg viewBox="0 0 32 32" role="presentation"><path d="M25 21A12 12 0 0 1 11 7a12 12 0 1 0 14 14z"/></svg>
+        </span>
+      </span>
+    </label>`
+}
 
 function siteHeader(backHref, backText) {
   return `
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="/" aria-label="Sagenk Stud beranda"><span class="brand-mark" aria-hidden="true">?</span><span class="brand-name">Sagenk Stud</span></a>
-        <a class="btn btn-secondary header-back" href="${backHref}"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>${backText}</a>
+        <div class="header-controls">
+          ${themeToggle()}
+          <a class="btn btn-secondary header-back" href="${backHref}"><span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>${backText}</a>
+        </div>
       </div>
     </header>`
 }
@@ -50,27 +170,34 @@ function courseCard(subject) {
 }
 
 // ---------- API ----------
-app.get('/api/manifest', (req, res) => res.json(MANIFEST))
-app.get('/api/subjects', (req, res) => res.json(MANIFEST.subjects))
-app.get('/api/subject/:slug', (req, res) => {
-  const s = subjectsBySlug[req.params.slug]
-  if (!s) return res.status(404).json({ error: 'subject not found' })
-  res.json(s)
-})
-app.get('/api/subject/:slug/bab/:bab', (req, res) => {
-  const s = subjectsBySlug[req.params.slug]
-  if (!s) return res.status(404).json({ error: 'subject not found' })
-  const ch = s.chapters.find((c) => c.slug === req.params.bab)
-  if (!ch) return res.status(404).json({ error: 'chapter not found' })
-  res.json(ch)
+app.post('/api/subject/:slug/assessment', (req, res) => {
+  const subject = subjectsBySlug[req.params.slug]
+  if (!subject) return res.status(404).json({ error: 'subject not found' })
+  if (
+    !req.body ||
+    typeof req.body.id !== 'string' ||
+    typeof req.body.answer !== 'string'
+  ) {
+    return res.status(400).json({ error: 'id and answer are required' })
+  }
+  const answer = req.body.answer.trim()
+  if (!answer) return res.status(400).json({ error: 'answer is required' })
+  if (answer.length > 50000) {
+    return res.status(413).json({ error: 'answer is too long' })
+  }
+  const params = (subject.assessmentParams || []).find(
+    (item) => item.id === req.body.id
+  )
+  if (!params) return res.status(404).json({ error: 'assessment not found' })
+  res.json(scoreParameterizedAnswer(answer, params))
 })
 
 // ---------- Pages (server-rendered shell with data injected) ----------
 function shell(title, body, dataId, data) {
   const script = data
-    ? `<script id="${dataId}" type="application/json">${JSON.stringify(data)}</script>`
+    ? `<script id="${dataId}" type="application/json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`
     : ''
-  return `<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet"><link rel="stylesheet" href="/style.css"></head><body>${body}${script}<script src="/app.js"></script></body></html>`
+  return `<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><script>try{var savedTheme=localStorage.getItem('sagenk-stud-theme');if(savedTheme==='dark'||savedTheme==='light')document.documentElement.dataset.theme=savedTheme;}catch(error){console.warn('Tema tersimpan tidak dapat dibaca.',error);}</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet"><link rel="stylesheet" href="/style.css"></head><body>${body}${script}<script src="/app.js"></script></body></html>`
 }
 
 function textItems(items) {
@@ -79,18 +206,33 @@ function textItems(items) {
     .filter((item) => typeof item === 'string' && item.trim())
 }
 
+function escapeHtml(value) {
+  return String(value).replace(
+    /[&<>"']/g,
+    (character) =>
+      ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;',
+      })[character]
+  )
+}
+
 app.get('/', (req, res) => {
   res.send(
     shell(
       'Sagenk Stud',
       `
     <main class="home-shell bg-tech-grid">
+      <div class="home-theme-control">${themeToggle()}</div>
       <div class="home-layout">
         <section class="home-copy">
           <div class="home-tag"><span class="material-symbols-outlined text-secondary" aria-hidden="true">menu_book</span><span class="font-mono">SAGENK STUD</span></div>
           <div class="home-intro">
             <h1>Pusat Bahan Belajarmu.</h1>
-            <p>Kumpulan materi kuliah, cheat sheet, flash card, dan latihan soal free to use. <br> *Part of Studisia.</p>
+            <p>Kumpulan materi kuliah, cheat sheet, flash card, dan latihan soal free to use.</p>
           </div>
           <div class="home-actions">
             <a href="/mata-pelajaran" class="btn"><span>Masuk ke Pilihan Mata Kuliah</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
@@ -148,23 +290,6 @@ app.get('/mapel/:slug/bab/:bab', (req, res) => {
   res.send(renderCoursePage(s, req.query.tab || 'materi', ch.slug))
 })
 
-app.get('/course-image/:subject/:chapter/:index', (req, res) => {
-  const subject = subjectsBySlug[req.params.subject]
-  const chapter =
-    subject && subject.chapters.find((item) => item.slug === req.params.chapter)
-  const index = Number(req.params.index)
-  const image =
-    chapter && chapter.images && Number.isInteger(index) && index >= 0
-      ? chapter.images[index]
-      : null
-  const match =
-    image &&
-    /^data:(image\/[a-zA-Z0-9.+-]+);base64,([A-Za-z0-9+/=]+)$/.exec(image.src)
-  if (!match) return res.status(404).send('Image not found')
-  res.set('Cache-Control', 'public, max-age=3600')
-  res.type(match[1]).send(Buffer.from(match[2], 'base64'))
-})
-
 app.get('/support-kreator', (req, res) => {
   res.send(
     shell(
@@ -199,14 +324,16 @@ app.get('/support-kreator', (req, res) => {
 })
 
 function renderCoursePage(subject, selectedTab, initialChapterSlug) {
-  const availableTabs = ['materi', 'cheatsheet', 'flashcard', 'kuis']
-  const activeTab = availableTabs.includes(selectedTab) ? selectedTab : 'materi'
+  const hasPlayground = subject.slug === 'dasar-dasar-pemrograman'
   const tabItems = [
     ['materi', 'menu_book', 'Materi'],
     ['cheatsheet', 'fact_check', 'Cheat Sheet'],
     ['flashcard', 'style', 'Flash Card'],
     ['kuis', 'quiz', 'Latihan Soal'],
   ]
+  if (hasPlayground) tabItems.push(['playground', 'code', 'Playground'])
+  const availableTabs = tabItems.map(([id]) => id)
+  const activeTab = availableTabs.includes(selectedTab) ? selectedTab : 'materi'
   const tabs = tabItems
     .map(
       ([id, icon, label]) => `
@@ -227,7 +354,7 @@ function renderCoursePage(subject, selectedTab, initialChapterSlug) {
     .map((item) => item.title)
     .slice(0, 4)
     .join(', ')
-  const clientSubject = Object.assign({}, subject, {
+  const clientSubject = Object.assign({}, publicSubject(subject), {
     initialChapterSlug,
     chapters: subject.chapters.map((ch) =>
       Object.assign({}, ch, { images: [] })
@@ -256,11 +383,79 @@ function renderCoursePage(subject, selectedTab, initialChapterSlug) {
 }
 
 function renderTabContent(tab, subject) {
+  if (tab === 'playground' && subject.slug === 'dasar-dasar-pemrograman') {
+    const assignments = subject.playgroundAssignments || []
+    if (!assignments.length) {
+      return `<article class="empty-card"><h2>Playground belum tersedia</h2><p>Belum ada studi kasus atau tugas implementasi untuk mata kuliah ini.</p></article>`
+    }
+    const firstAssignment = assignments[0]
+    return `
+      <section class="playground-workspace" aria-label="Playground Dasar-Dasar Pemrograman">
+        <header class="playground-header">
+          <div>
+            <span class="font-mono text-secondary">PLAYGROUND · TUGAS TERBUKA</span>
+            <h2>Studi kasus &amp; implementasi</h2>
+            <p>Tulis solusi dari awal tanpa kode contoh. Penilaian berbasis parameter memberi skor dan saran; kode tidak dijalankan.</p>
+          </div>
+        </header>
+        <div class="playground-layout">
+          <nav class="playground-task-nav" id="playground-task-list" aria-label="Daftar tugas playground">
+            ${subject.chapters
+              .map((chapter) => {
+                const chapterAssignments = assignments.filter(
+                  (task) => task.chapterOrder === chapter.order
+                )
+                if (!chapterAssignments.length) return ''
+                return `
+                <section class="playground-task-group">
+                  <h3>${escapeHtml(chapter.title)}</h3>
+                  ${chapterAssignments
+                    .map(
+                      (task) => `
+                    <button type="button" class="playground-task-button${task.id === firstAssignment.id ? ' active' : ''}" data-playground-task="${escapeHtml(task.id)}" aria-pressed="${task.id === firstAssignment.id}">
+                      <span class="playground-task-type">${task.type === 'case' ? 'Studi kasus' : 'Implementasi'}</span>
+                      <span>${escapeHtml(task.label)}</span>
+                    </button>
+                  `
+                    )
+                    .join('')}
+                </section>`
+              })
+              .join('')}
+          </nav>
+          <article class="playground-task-card" id="playground-task-panel">
+            <p class="playground-task-chapter" id="playground-task-chapter">${escapeHtml(firstAssignment.chapterTitle)}</p>
+            <span class="playground-task-type" id="playground-task-type">${firstAssignment.type === 'case' ? 'Studi kasus' : 'Implementasi'}</span>
+            <h3 id="playground-task-title">${escapeHtml(firstAssignment.label)}</h3>
+            <p id="playground-task-instruction" class="playground-task-instruction">${escapeHtml(firstAssignment.question)}</p>
+            <label for="playground-answer">Solusi Anda</label>
+            <textarea id="playground-answer" class="playground-answer" rows="16" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+            <div class="playground-assessment-actions">
+              <button id="playground-assess" type="button" class="btn">Nilai solusi</button>
+              <span>Jawaban dipertahankan saat berpindah tugas.</span>
+            </div>
+            <div id="playground-feedback" class="quiz-feedback" hidden aria-live="polite"></div>
+          </article>
+        </div>
+      </section>`
+  }
   if (tab === 'materi') {
     return `
       <div class="materi-layout">
         <article class="lesson-card materi-content">
-          ${subject.chapters.map((chapter, idx) => renderChapterContent(chapter, subject, idx)).join('')}
+          ${subject.chapters.map((chapter, idx) => renderChapterContent(chapter, idx)).join('')}
+          ${
+            subject.supplementaryMaterials
+              ? `
+          <section class="source-material-section">
+            <header class="source-material-header">
+              <span class="font-mono text-secondary">MATERI PENDUKUNG</span>
+              <h2>Bacaan Pendukung &amp; Referensi</h2>
+            </header>
+            <div class="source-material-content">${subject.supplementaryMaterials}</div>
+          </section>`
+              : ''
+          }
         </article>
         <aside class="materi-sidebar" aria-label="Navigasi dan poin kunci modul">
           <div class="keypoints-card">
@@ -295,8 +490,12 @@ function renderTabContent(tab, subject) {
   }
   if (tab === 'cheatsheet') {
     const allCheatsheets = subject.chapters.filter((ch) => ch.cheatsheet)
-    if (!allCheatsheets.length)
+    if (!allCheatsheets.length && !subject.cheatsheet)
       return `<article class="empty-card"><span class="material-symbols-outlined" aria-hidden="true">fact_check</span><h2>Cheat Sheet belum tersedia</h2><p>Mata kuliah ini belum memiliki cheat sheet. Anda tetap bisa meninjau materi, flash card, dan latihan soal.</p></article>`
+    const renderCheatsheetBody = (cheatsheet) =>
+      cheatsheet.bodyHtml
+        ? `<div class="cheatsheet-body cheatsheet-body-rich">${cheatsheet.bodyHtml}</div>`
+        : `<div class="cheatsheet-body">${cheatsheet.body.replace(/\n/g, '<br>')}</div>${cheatsheet.keypoint ? `<p class="cheatsheet-keypoint">${cheatsheet.keypoint}</p>` : ''}`
     return `
       <article class="cheatsheet-card">
         <header class="cheatsheet-header">
@@ -304,19 +503,28 @@ function renderTabContent(tab, subject) {
           <h2>${subject.name} — Semua Rumus & Ringkasan</h2>
         </header>
         <div class="cheatsheet-chapters">
+          ${
+            subject.cheatsheet
+              ? `
+            <section class="cheatsheet-chapter" id="cheatsheet-overview">
+              <h3 class="chapter-title">${subject.cheatsheet.title}</h3>
+              ${renderCheatsheetBody(subject.cheatsheet)}
+            </section>
+          `
+              : ''
+          }
           ${allCheatsheets
             .map(
               (chapter) => `
             <section class="cheatsheet-chapter" id="cheatsheet-${chapter.slug}">
               <h3 class="chapter-title">${String(chapter.order + 1).padStart(2, '0')} · ${chapter.title}</h3>
-              <div class="cheatsheet-body">${chapter.cheatsheet.body.replace(/\n/g, '<br>')}</div>
-              <p class="cheatsheet-keypoint">${chapter.cheatsheet.keypoint}</p>
+                ${renderCheatsheetBody(chapter.cheatsheet)}
             </section>
           `
             )
             .join('')}
         </div>
-        <nav class="cheatsheet-nav"><h3>Navigasi Cheat Sheet</h3>${allCheatsheets.map((item) => `<a href="#cheatsheet-${item.slug}"><span>${String(item.order + 1).padStart(2, '0')}</span>${item.title}</a>`).join('')}</nav>
+        <nav class="cheatsheet-nav"><h3>Navigasi Cheat Sheet</h3>${subject.cheatsheet ? '<a href="#cheatsheet-overview"><span>00</span>Rumus inti semua bab</a>' : ''}${allCheatsheets.map((item) => `<a href="#cheatsheet-${item.slug}"><span>${String(item.order + 1).padStart(2, '0')}</span>${item.title}</a>`).join('')}</nav>
       </article>`
   }
   if (tab === 'flashcard') {
@@ -372,7 +580,7 @@ function renderTabContent(tab, subject) {
           <span class="font-mono text-secondary">LATIHAN SOAL LENGKAP</span>
           <h2>${subject.name} — ${allQuiz.length} Soal</h2>
         </header>
-        <div class="quiz-meta"><span id="qmeta"></span><span>Pilihan Ganda</span></div>
+        <div class="quiz-meta"><span id="qmeta"></span><span>Pilihan Ganda, Isian Kode &amp; Uraian</span></div>
         <div id="qa"></div>
         <div class="quiz-chapter-nav" id="quiz-chapter-nav">
           <label for="quiz-chapter-select">Filter bab:</label>
@@ -392,12 +600,12 @@ function renderTabContent(tab, subject) {
   return ''
 }
 
-function renderChapterContent(chapter, subject, chapterIndex) {
+function renderChapterContent(chapter, chapterIndex) {
   const moduleNum = String(chapter.order + 1).padStart(2, '0')
   const sections = chapter.materi.flatMap((item, itemIdx) => {
-    if (item.type === 'poin') {
+    if (item.type === 'poin' || item.type === 'pendalaman') {
       const html = `
-        <section class="content-section" id="${chapter.slug}-poin">
+        <section class="content-section${item.type === 'pendalaman' ? ' content-deepening' : ''}" id="${chapter.slug}-${item.type}">
           <div class="section-header">
             <span class="section-number">${moduleNum}.${itemIdx + 1}</span>
             <h3>${item.title}</h3>
@@ -423,21 +631,6 @@ function renderChapterContent(chapter, subject, chapterIndex) {
         text: `${block.h} ${block.p.join(' ')}`,
       }))
     }
-    if (item.type === 'pendalaman') {
-      const html = `
-        <section class="content-section content-deepening" id="${chapter.slug}-pendalaman">
-          <div class="section-header">
-            <span class="section-number">${moduleNum}.${itemIdx + 1}</span>
-            <h3>${item.title}</h3>
-          </div>
-          <ul class="content-list">${textItems(item.items)
-            .map((text) => `<li>${text}</li>`)
-            .join('')}</ul>
-        </section>`
-      return [
-        { html, text: `${item.title} ${textItems(item.items).join(' ')}` },
-      ]
-    }
     return []
   })
 
@@ -461,7 +654,7 @@ function renderChapterContent(chapter, subject, chapterIndex) {
     const imageHtml = `
       <figure class="content-figure">
         <button type="button" class="content-image-button" aria-label="Perbesar gambar: ${image.caption}">
-            <img src="${image.src.startsWith('data:image/') ? `/course-image/${encodeURIComponent(subject.slug)}/${encodeURIComponent(chapter.slug)}/${imgIdx}` : image.src}" alt="${image.caption}" loading="lazy">
+            <img src="${image.src}" alt="${image.caption}" loading="lazy">
         </button>
         <figcaption>Gambar ${moduleNum}.${imgIdx + 1} — ${image.caption}</figcaption>
       </figure>`
@@ -497,43 +690,6 @@ function renderKeyPoints(chapter) {
       .join('')}</ul>
   `
     : '<p>Ringkasan poin kunci belum tersedia untuk modul ini.</p>'
-}
-
-function renderMaterials(chapter) {
-  if (!chapter.materi.length)
-    return '<p>Belum tersedia materi untuk modul ini.</p>'
-  return chapter.materi
-    .map((item) => {
-      if (item.type === 'poin') {
-        return `<section class="material-section"><h3>${item.title}</h3><ul>${textItems(
-          item.items
-        )
-          .map((text) => `<li>${text}</li>`)
-          .join('')}</ul></section>`
-      }
-      if (item.type === 'mendalam') {
-        return `<section class="material-section"><h3>${item.title}</h3>${item.blocks.map((block) => `<h4>${block.h}</h4>${block.p.map((text) => `<p>${text}</p>`).join('')}`).join('')}</section>`
-      }
-      if (item.type === 'pendalaman') {
-        return `<section class="material-section"><h3>${item.title}</h3><ul>${textItems(
-          item.items
-        )
-          .map((text) => `<li>${text}</li>`)
-          .join('')}</ul></section>`
-      }
-      return ''
-    })
-    .join('')
-}
-
-function renderImages(chapter) {
-  if (!chapter.images || !chapter.images.length) return ''
-  return chapter.images
-    .map(
-      (image) =>
-        `<figure class="lesson-figure"><img src="${image.src}" alt="${image.caption}"><figcaption>${image.caption}</figcaption></figure>`
-    )
-    .join('')
 }
 
 app.listen(PORT, () =>
