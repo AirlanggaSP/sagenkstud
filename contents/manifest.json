@@ -8,8 +8,8 @@
   "subjectCount": 3,
   "subjects": [
     {
-      "name": "Fisiologi Tanaman — Bahan Belajar Interaktif",
-      "slug": "fisiologi-tanaman-bahan-belajar-interaktif",
+      "name": "Fisiologi Tanaman",
+      "slug": "fisiologi-tanaman",
       "source": "Belajar_Fisiologi_Tanaman_Gabungan.html",
       "chapterCount": 5,
       "chapters": [
@@ -133,23 +133,13 @@
             },
             {
               "question": "Jagung dengan satuan panas 1.120 °C·hari ditanam di lokasi bersuhu harian rata-rata 26 °C (Tmin jagung 10 °C). Umur sampai panen adalah ...",
-              "options": [
-                "56 hari",
-                "70 hari",
-                "84 hari",
-                "112 hari"
-              ],
+              "options": ["56 hari", "70 hari", "84 hari", "112 hari"],
               "answer": 1,
               "explanation": "S = (T − Tmin) × t → t = 1.120 ÷ (26 − 10) = 1.120 ÷ 16 = 70 hari (kasus asli materi Bogor). Opsi 56 dan 84 muncul bila kontribusi suhu harian salah dihitung (20 atau 13,3), dan 112 bila Tmin diabaikan (1.120 ÷ 10)."
             },
             {
               "question": "Satuan densitas fluks foton yang dipakai untuk mengukur cahaya bagi fotosintesis adalah ...",
-              "options": [
-                "W/m²",
-                "lux",
-                "fc",
-                "µmol m⁻² s⁻¹"
-              ],
+              "options": ["W/m²", "lux", "fc", "µmol m⁻² s⁻¹"],
               "answer": 3,
               "explanation": "Densitas fluks foton menghitung jumlah foton daerah PAR per satuan luas per satuan waktu dengan satuan µmol m⁻² s⁻¹. W/m² adalah irradiansi radiometrik; lux dan fc adalah iluminansi fotometrik yang dibobot sensitivitas mata manusia."
             },
@@ -390,12 +380,7 @@
             },
             {
               "question": "Tanah dikatakan salin menurut materi bila konduktivitas listrik (EC) larutan tanah ...",
-              "options": [
-                "> 2 dS/m",
-                "> 4 dS/m",
-                "> 8 dS/m",
-                "> 16 dS/m"
-              ],
+              "options": ["> 2 dS/m", "> 4 dS/m", "> 8 dS/m", "> 16 dS/m"],
               "answer": 1,
               "explanation": "Kriteria materi: EC > 4 dS/m, setara ±40 mM NaCl dalam larutan tanah. Angka lain tidak sesuai materi."
             },
@@ -599,12 +584,7 @@
             },
             {
               "question": "Hormon yang menginduksi enzim hidrolitik (α-amilase) pada lapisan aleuron biji serealia berkecambah adalah ...",
-              "options": [
-                "auksin",
-                "giberelin",
-                "sitokinin",
-                "asam absisat"
-              ],
+              "options": ["auksin", "giberelin", "sitokinin", "asam absisat"],
               "answer": 1,
               "explanation": "GA dari embrio menginduksi enzim hidrolitik (lipase, amilase) di endosperm/aleuron untuk mengurai cadangan makanan — diagram perkecambahan barley pada materi. ABA justru menghambat perkecambahan dan menjadi antagonis GA."
             },
@@ -826,23 +806,13 @@
           "quiz": [
             {
               "question": "Biomassa 15 t/ha dengan hasil biji 6 t/ha memiliki indeks panen ...",
-              "options": [
-                "0,30",
-                "0,36",
-                "0,40",
-                "0,45"
-              ],
+              "options": ["0,30", "0,36", "0,40", "0,45"],
               "answer": 2,
               "explanation": "IP = 6 ÷ 15 = 0,40 — berada di kisaran padi (0,40–0,55). Opsi 0,36 = 6÷16,7; 0,30 dan 0,45 muncul bila pembagian salah (6÷20 atau biji 6,75)."
             },
             {
               "question": "Hasil 900 g/m² setara dengan ...",
-              "options": [
-                "0,9 t/ha",
-                "9,0 t/ha",
-                "90 t/ha",
-                "900 t/ha"
-              ],
+              "options": ["0,9 t/ha", "9,0 t/ha", "90 t/ha", "900 t/ha"],
               "answer": 1,
               "explanation": "Konversi materi: 1 g/m² = 0,01 t/ha, sehingga 900 g/m² = 9,0 t/ha (contoh jagung asli materi). 0,9 t/ha salah faktor 10; 90 dan 900 salah dua-tiga faktor 10."
             },
@@ -859,12 +829,7 @@
             },
             {
               "question": "Hasil panen 8,5 t/ha pada kadar air 18% dijadikan standar kadar air 14%. Hasil terstandar = bobot × (100−KA)÷(100−KA std) = ...",
-              "options": [
-                "8,10 t/ha",
-                "8,30 t/ha",
-                "8,50 t/ha",
-                "9,06 t/ha"
-              ],
+              "options": ["8,10 t/ha", "8,30 t/ha", "8,50 t/ha", "9,06 t/ha"],
               "answer": 0,
               "explanation": "8,5 × 82 ÷ 86 = 8,10 t/ha (diverifikasi dengan kode). Opsi 8,30 dan 8,50 muncul bila koreksi salah arah/parsial; 9,06 bila rumus dibalik (× 86/82) — naik, padahal mengeringkan selalu menurunkan bobot."
             },
@@ -1064,12 +1029,7 @@
           "quiz": [
             {
               "question": "Pada percobaan FACE (+200 ppm CO₂ lahan terbuka), kenaikan rata-rata hasil tanaman C₃ tanpa cekaman adalah sekitar ...",
-              "options": [
-                "+31%",
-                "+22%",
-                "+18%",
-                "+10%"
-              ],
+              "options": ["+31%", "+22%", "+18%", "+10%"],
               "answer": 2,
               "explanation": "FACE: hasil C₃ +18% tanpa cekaman (menyusut ±10% bila N kurang/panas +2 °C; ≈0% untuk C₄). +31% adalah kenaikan fotosintesis dan −22% konduktansi stomata — angka-angka yang sengaja dijadikan pengecoh."
             },
@@ -1086,12 +1046,7 @@
             },
             {
               "question": "Data IRRI (Peng et al., 2004) menunjukkan setiap kenaikan 1 °C suhu minimum (malam) selama musim tanam menurunkan hasil gabah sekitar ...",
-              "options": [
-                "−1%",
-                "−5%",
-                "−10%",
-                "−15%"
-              ],
+              "options": ["−1%", "−5%", "−10%", "−15%"],
               "answer": 2,
               "explanation": "Materi: −10% hasil gabah per +1 °C suhu minimum; penyebab utama respirasi pemeliharaan malam yang menaik, bukan suhu maksimum siang."
             },
@@ -1108,12 +1063,7 @@
             },
             {
               "question": "Konsentrasi CO₂ praindustri yang dipakai materi sebagai pembanding adalah sekitar ...",
-              "options": [
-                "220 ppm",
-                "280 ppm",
-                "340 ppm",
-                "422,79 ppm"
-              ],
+              "options": ["220 ppm", "280 ppm", "340 ppm", "422,79 ppm"],
               "answer": 1,
               "explanation": "Materi: ±280 ppm sebelum Revolusi Industri (±1750); puncak bulanan Mauna Loa 430,5 ppm (Mei 2025). 422,79 ppm adalah rata-rata tahunan global 2024 (NOAA, konten di luar materi)."
             },
@@ -2043,12 +1993,7 @@
           "quiz": [
             {
               "question": "Resistensi yang dikendalikan satu gen dan mudah ditembus satu mutasi patogen disebut …",
-              "options": [
-                "Poligenik",
-                "Monogenik",
-                "Horizontal",
-                "Toleransi"
-              ],
+              "options": ["Poligenik", "Monogenik", "Horizontal", "Toleransi"],
               "answer": 1,
               "explanation": "Materi: monogenik = satu gen, resistensi tinggi tetapi mudah ditembus karena satu mutasi patogen cukup; poligenik = banyak gen, sedang tetapi lebih awet."
             },
@@ -2065,12 +2010,7 @@
             },
             {
               "question": "Strategi pengendalian hayati yang melepas musuh alami dalam jumlah besar sekaligus untuk penekanan segera (tanpa harapan populasi bertahan lama) adalah …",
-              "options": [
-                "Inokulasi",
-                "Inundasi",
-                "Konservasi",
-                "Introduksi"
-              ],
+              "options": ["Inokulasi", "Inundasi", "Konservasi", "Introduksi"],
               "answer": 1,
               "explanation": "Materi: inundasi = pelepasan besar sekaligus untuk penekanan segera (contoh: Trichogramma massal di tebu); inokulasi = sedikit di awal musim agar berpopulasi; konservasi = mengelola habitat; introduksi = strategi untuk penyakit."
             }
@@ -2395,12 +2335,7 @@
             },
             {
               "question": "Tanah dengan pH 5,0 termasuk kriteria…",
-              "options": [
-                "Sangat masam",
-                "Masam",
-                "Agak masam",
-                "Netral"
-              ],
+              "options": ["Sangat masam", "Masam", "Agak masam", "Netral"],
               "answer": 1,
               "explanation": "4,5–5,5 = masam; <4,5 sangat masam; 5,6–6,5 agak masam."
             },
@@ -2428,23 +2363,13 @@
             },
             {
               "question": "P paling tersedia pada pH sekitar…",
-              "options": [
-                "4,0",
-                "5,0",
-                "6,3–6,5",
-                "8,5"
-              ],
+              "options": ["4,0", "5,0", "6,3–6,5", "8,5"],
               "answer": 2,
               "explanation": "Di pH rendah P terikat Al-P; di pH tinggi menjadi Ca-P."
             },
             {
               "question": "Perbandingan tanah : aquades pada pengukuran pH di materi…",
-              "options": [
-                "1 : 1",
-                "1 : 2,5",
-                "1 : 5",
-                "1 : 10"
-              ],
+              "options": ["1 : 1", "1 : 2,5", "1 : 5", "1 : 10"],
               "answer": 2,
               "explanation": "Sampel dicampur aquades 1:5, dikocok, diukur."
             },
@@ -2494,12 +2419,7 @@
             },
             {
               "question": "Lapisan 0–20 cm (±2.400 ton tanah/ha) dengan Al-dd 3 cmol(+)/kg. Secara stoikiometri CaCO₃ yang dibutuhkan…",
-              "options": [
-                "0,36 ton",
-                "3,6 ton",
-                "36 ton",
-                "7,2 ton"
-              ],
+              "options": ["0,36 ton", "3,6 ton", "36 ton", "7,2 ton"],
               "answer": 1,
               "explanation": "3 cmol(+)/kg = 72.000 mol(+)/ha × 50 g = 3.600 kg. Praktik lapangan memakai uji kebutuhan kapur."
             },
@@ -2658,23 +2578,13 @@
           "quiz": [
             {
               "question": "Gejala daun tua menguning dan pertumbuhan lambat menunjukkan kekurangan…",
-              "options": [
-                "N",
-                "Ca",
-                "B",
-                "Fe"
-              ],
+              "options": ["N", "Ca", "B", "Fe"],
               "answer": 0,
               "explanation": "N mobil sehingga gejala muncul di daun tua."
             },
             {
               "question": "Blossom end rot disebabkan kekurangan…",
-              "options": [
-                "K",
-                "Mg",
-                "Ca",
-                "S"
-              ],
+              "options": ["K", "Mg", "Ca", "S"],
               "answer": 2,
               "explanation": "Ca berperan pada dinding sel; Ca immobil."
             },
@@ -2713,23 +2623,13 @@
             },
             {
               "question": "Hara yang berbentuk H₂PO₄⁻ dan HPO₄²⁻ adalah…",
-              "options": [
-                "N",
-                "P",
-                "K",
-                "S"
-              ],
+              "options": ["N", "P", "K", "S"],
               "answer": 1,
               "explanation": "Bentuk serapan fosfor."
             },
             {
               "question": "Klorosis antarurat pada daun MUDA lebih mungkin kekurangan…",
-              "options": [
-                "Mg",
-                "N",
-                "Fe",
-                "K"
-              ],
+              "options": ["Mg", "N", "Fe", "K"],
               "answer": 2,
               "explanation": "Fe kurang mobil; Mg dan N mobil sehingga gejala di daun tua."
             },
@@ -2903,23 +2803,13 @@
             },
             {
               "question": "15% P₂O₅ setara kira-kira…",
-              "options": [
-                "15% P",
-                "6,54% P",
-                "34,4% P",
-                "12,45% P"
-              ],
+              "options": ["15% P", "6,54% P", "34,4% P", "12,45% P"],
               "answer": 1,
               "explanation": "P = P₂O₅ × 0,436 = 6,54%."
             },
             {
               "question": "Untuk 120 kg N/ha dengan urea 46% N dibutuhkan urea…",
-              "options": [
-                "55 kg/ha",
-                "120 kg/ha",
-                "260,9 kg/ha",
-                "552 kg/ha"
-              ],
+              "options": ["55 kg/ha", "120 kg/ha", "260,9 kg/ha", "552 kg/ha"],
               "answer": 2,
               "explanation": "120 ÷ 0,46 = 260,9 kg/ha."
             },
@@ -2980,12 +2870,7 @@
             },
             {
               "question": "Target 120 kg N/ha. Dipakai 240 kg NPK 15-15-15; sisa N dari urea 46% sebanyak…",
-              "options": [
-                "260,9 kg",
-                "182,6 kg",
-                "84 kg",
-                "36 kg"
-              ],
+              "options": ["260,9 kg", "182,6 kg", "84 kg", "36 kg"],
               "answer": 1,
               "explanation": "NPK memasok 36 kg N; sisa 84 ÷ 0,46 = 182,6 kg."
             },
@@ -3138,12 +3023,7 @@
           "quiz": [
             {
               "question": "Keunggulan utama mikoriza bagi tanaman adalah meningkatkan serapan…",
-              "options": [
-                "N saja",
-                "P",
-                "Air saja",
-                "Cahaya"
-              ],
+              "options": ["N saja", "P", "Air saja", "Cahaya"],
               "answer": 1,
               "explanation": "Juga S, Zn, Cu, serta toleran kering, pH rendah, salin."
             },
@@ -3171,12 +3051,7 @@
             },
             {
               "question": "Agen pemindah tanah utama di tropik setelah cacing adalah…",
-              "options": [
-                "Semut dan rayap",
-                "Kutu daun",
-                "Burung",
-                "Katak"
-              ],
+              "options": ["Semut dan rayap", "Kutu daun", "Burung", "Katak"],
               "answer": 0,
               "explanation": "Makrofauna: semut, rayap, milipeda, centipeda."
             },
@@ -3193,12 +3068,7 @@
             },
             {
               "question": "P tersedia kotoran cacing dibanding tanah 0–15 cm sekitar…",
-              "options": [
-                "Sama",
-                "2×",
-                "7×",
-                "70×"
-              ],
+              "options": ["Sama", "2×", "7×", "70×"],
               "answer": 2,
               "explanation": "150 ÷ 20,8 ≈ 7,2."
             },
@@ -3339,12 +3209,7 @@
           "quiz": [
             {
               "question": "Soil Taxonomy memiliki berapa kategori?",
-              "options": [
-                "4",
-                "5",
-                "6",
-                "12"
-              ],
+              "options": ["4", "5", "6", "12"],
               "answer": 2,
               "explanation": "Order, Suborder, Greatgroup, Subgroup, Family, Seri."
             },
@@ -3372,23 +3237,13 @@
             },
             {
               "question": "Kelas kemampuan lahan USDA yang harus dibiarkan alami…",
-              "options": [
-                "I",
-                "IV",
-                "VII",
-                "VIII"
-              ],
+              "options": ["I", "IV", "VII", "VIII"],
               "answer": 3,
               "explanation": "I–IV tanaman semusim/tahunan; V–VII padang/hutan."
             },
             {
               "question": "Subkelas kemampuan lahan 'w' menunjukkan faktor penghambat…",
-              "options": [
-                "Erosi",
-                "Air",
-                "Perakaran",
-                "Iklim"
-              ],
+              "options": ["Erosi", "Air", "Perakaran", "Iklim"],
               "answer": 1,
               "explanation": "e = erosi, w = air, s = perakaran, c = iklim."
             },
@@ -3427,34 +3282,19 @@
             },
             {
               "question": "Karakteristik lahan: S1 semua kecuali hara tersedia S3. Kelas akhir…",
-              "options": [
-                "S1",
-                "S2",
-                "S3 (subkelas S3n)",
-                "N1"
-              ],
+              "options": ["S1", "S2", "S3 (subkelas S3n)", "N1"],
               "answer": 2,
               "explanation": "Ditentukan faktor pembatas terberat."
             },
             {
               "question": "Menurut Puslittanak (2000), ordo dengan luas terbesar di antara ordo utama Indonesia adalah…",
-              "options": [
-                "Oxisol",
-                "Vertisol",
-                "Inceptisol",
-                "Andisol"
-              ],
+              "options": ["Oxisol", "Vertisol", "Inceptisol", "Andisol"],
               "answer": 2,
               "explanation": "Inceptisol ±70,5 juta ha (37,5%). Ultisol sekitar 25% menurut sumber lain."
             },
             {
               "question": "Ultisol di Indonesia terluas di pulau…",
-              "options": [
-                "Jawa",
-                "Kalimantan",
-                "Bali",
-                "Sulawesi"
-              ],
+              "options": ["Jawa", "Kalimantan", "Bali", "Sulawesi"],
               "answer": 1,
               "explanation": "±21,9 juta ha di Kalimantan, lalu Sumatera ±9,5 juta ha."
             }
@@ -3586,12 +3426,7 @@
             },
             {
               "question": "Pada diskusi soil health, kisaran pH ideal yang dicatat adalah…",
-              "options": [
-                "3,5–4,5",
-                "5,5–7,5",
-                "8–9",
-                "<4"
-              ],
+              "options": ["3,5–4,5", "5,5–7,5", "8–9", "<4"],
               "answer": 1,
               "explanation": "Di bawahnya Al racun; di atasnya salinitas/Na⁺ menyulitkan serapan air."
             },
@@ -3663,12 +3498,7 @@
             },
             {
               "question": "Oxisol berliat tetapi retensi airnya mirip…",
-              "options": [
-                "Vertisol",
-                "Tanah berpasir",
-                "Gambut",
-                "Gelisol"
-              ],
+              "options": ["Vertisol", "Tanah berpasir", "Gambut", "Gelisol"],
               "answer": 1,
               "explanation": "Struktur granuler dan oksida membuat air mudah lepas."
             },
@@ -3713,7 +3543,5 @@
       ]
     }
   ],
-  "unclassified": [
-    "strukutur.png"
-  ]
+  "unclassified": ["strukutur.png"]
 }
