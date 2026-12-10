@@ -239,7 +239,7 @@ app.get('/', (req, res) => {
             <a href="/support-kreator" class="btn btn-secondary"><span class="material-symbols-outlined text-secondary" aria-hidden="true">qr_code_2</span><span>Support Kreator</span></a>
           </div>
           <div class="social-row">
-            <span class="social-caption">Dibuat oleh Kreator · Terhubung di:</span>
+            <span class="social-caption">Dibuat oleh Erlans · Terhubung di:</span>
             <nav aria-label="Sosial media kreator">
               <a href="https://github.com/AirlanggaSP/" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">code</span>GitHub</a>
               <a href="https://instagram.com/erlangg.sp/" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>Instagram</a>

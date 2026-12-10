@@ -197,7 +197,7 @@ function extractImages(images, dir, slug, chapterSlug) {
 
 function collectSourceFiles() {
   if (!fs.existsSync(SOURCE)) {
-    throw new Error(`Source directory not found: ${SOURCE}`)
+    return []
   }
 
   const files = fs
@@ -223,11 +223,21 @@ function collectSourceFiles() {
 }
 
 const files = collectSourceFiles()
-console.log('Found source files:', files)
 
 if (files.length === 0) {
-  throw new Error(`No source HTML files found in ${SOURCE}`)
+  const manifestPath = path.join(CONTENTS, 'manifest.json')
+  if (!fs.existsSync(manifestPath)) {
+    throw new Error(`No source HTML files or generated manifest found in ${ROOT}`)
+  }
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
+  if (!Array.isArray(manifest.subjects)) {
+    throw new Error(`Invalid generated manifest: ${manifestPath}`)
+  }
+  console.log('No source HTML files found; using the committed manifest.')
+  process.exit(0)
 }
+
+console.log('Found source files:', files)
 
 const subjects = []
 
@@ -621,6 +631,38 @@ if (plantProtection && fs.existsSync(extraPath)) {
 }
 
 const manifest = { subjects }
+const assetDirectory = path.join(ROOT, 'public', 'assets')
+const referencedImages = new Set()
+
+for (const subject of subjects) {
+  for (const chapter of subject.chapters) {
+    for (const image of chapter.images) referencedImages.add(image.src)
+    for (const question of chapter.quiz) {
+      if (question.image) referencedImages.add(question.image)
+    }
+  }
+}
+
+// shortcut: pruning relies on the extractor's filename pattern; revisit if it changes.
+if (fs.existsSync(assetDirectory)) {
+  for (const directory of fs.readdirSync(assetDirectory, { withFileTypes: true })) {
+    if (!directory.isDirectory()) continue
+    const directoryPath = path.join(assetDirectory, directory.name)
+    for (const file of fs.readdirSync(directoryPath, { withFileTypes: true })) {
+      if (
+        !file.isFile() ||
+        !file.name.startsWith(`${directory.name}-`) ||
+        !/-\d+\.(?:jpg|jpeg|png|gif|webp|svg|bin)$/i.test(file.name)
+      ) {
+        continue
+      }
+      if (!referencedImages.has(`/assets/${directory.name}/${file.name}`)) {
+        fs.unlinkSync(path.join(directoryPath, file.name))
+      }
+    }
+    if (fs.readdirSync(directoryPath).length === 0) fs.rmdirSync(directoryPath)
+  }
+}
 
 fs.writeFileSync(
   path.join(CONTENTS, 'manifest.json'),
